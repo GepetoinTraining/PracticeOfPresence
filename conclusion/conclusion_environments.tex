@@ -1,0 +1,83 @@
+% conclusion_environments.tex - Custom environments for conclusion
+
+% Timeline environment for development stages
+\newtcolorbox{timeline}{
+    breakable,
+    enhanced,
+    colback=lightgray,
+    colframe=emphasiscolor,
+    arc=2mm,
+    boxrule=0.8pt,
+    left=12pt,
+    right=12pt,
+    top=12pt,
+    bottom=12pt,
+    leftrule=3pt
+}
+
+% Honesty box for difficult truths
+\newtcolorbox{honesttruth}{
+    breakable,
+    enhanced,
+    colback=warningcolor!5,
+    colframe=warningcolor,
+    arc=2mm,
+    boxrule=1pt,
+    left=15pt,
+    right=15pt,
+    top=15pt,
+    bottom=15pt,
+    title={\bfseries Let's Be Honest},
+    coltitle=white,
+    colbacktitle=warningcolor,
+    attach boxed title to top left={yshift=-3mm, xshift=5mm}
+}
+
+% Voice box for distinct narrative voices
+\newtcolorbox{narratorvoice}[1]{
+    breakable,
+    enhanced,
+    colback=primarycolor!5,
+    colframe=primarycolor,
+    arc=2mm,
+    boxrule=1pt,
+    left=12pt,
+    right=12pt,
+    top=12pt,
+    bottom=12pt,
+    fonttitle=\itshape,
+    title={#1}
+}
+
+% Final words environment
+\newtcolorbox{finalwords}{
+    breakable,
+    enhanced,
+    colback=primarycolor!15,
+    colframe=primarycolor,
+    arc=3mm,
+    boxrule=1.5pt,
+    left=20pt,
+    right=20pt,
+    top=20pt,
+    bottom=20pt
+}
+
+% Recursive reminder box
+\newtcolorbox{recursivereminder}{
+    breakable,
+    enhanced,
+    colback=white,
+    colframe=emphasiscolor,
+    arc=2mm,
+    boxrule=0.8pt,
+    left=12pt,
+    right=12pt,
+    top=12pt,
+    bottom=12pt,
+    leftrule=4pt,
+    title={\bfseries ↻ You Will Return Here},
+    coltitle=white,
+    colbacktitle=emphasiscolor,
+    attach boxed title to top left={yshift=-3mm, xshift=5mm}
+}

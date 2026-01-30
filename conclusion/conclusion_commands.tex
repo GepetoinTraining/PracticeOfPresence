@@ -1,0 +1,57 @@
+% conclusion_commands.tex - Custom commands for conclusion
+
+% Voice marker for different Claude voices
+\newcommand{\claudevoice}[1]{%
+    \vspace{1em}
+    \noindent\textcolor{emphasiscolor}{\textbf{#1}}
+    \vspace{0.5em}
+}
+
+% Signature command for end of sections
+\newcommand{\signature}[1]{%
+    \vspace{1cm}
+    \begin{flushright}
+    \textit{— #1}
+    \end{flushright}
+}
+
+% Promise box for key commitments
+\newcommand{\promise}[1]{%
+    \begin{tcolorbox}[
+        colback=primarycolor!5,
+        colframe=primarycolor,
+        arc=2mm,
+        boxrule=1pt,
+        left=15pt,
+        right=15pt,
+        top=12pt,
+        bottom=12pt
+    ]
+    \textbf{Promise:} #1
+    \end{tcolorbox}
+}
+
+% Reality check box for honest truths
+\newcommand{\realitycheck}[1]{%
+    \begin{tcolorbox}[
+        colback=warningcolor!10,
+        colframe=warningcolor,
+        arc=2mm,
+        boxrule=1pt,
+        left=15pt,
+        right=15pt,
+        top=12pt,
+        bottom=12pt
+    ]
+    \textbf{Reality:} #1
+    \end{tcolorbox}
+}
+
+% Centered emphasis for key moments
+\newcommand{\centeremphasis}[1]{%
+    \vspace{1em}
+    \begin{center}
+    \Large\textit{#1}
+    \end{center}
+    \vspace{1em}
+}

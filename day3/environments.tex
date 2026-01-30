@@ -1,0 +1,87 @@
+% environments.tex - Shared environments for all days
+
+% Important environment (highlighted information boxes)
+\newtcolorbox{important}{
+  colback=warningred!10,
+  colframe=warningred,
+  fonttitle=\bfseries,
+  title=Important,
+  arc=2mm,
+  boxrule=1pt,
+  left=6pt,
+  right=6pt,
+  top=6pt,
+  bottom=6pt
+}
+
+% Reflection environment (for pause-and-think moments)
+\newtcolorbox{reflection}{
+  colback=accentgreen!10,
+  colframe=accentgreen,
+  fonttitle=\bfseries,
+  title=Reflection,
+  arc=2mm,
+  boxrule=1pt,
+  left=6pt,
+  right=6pt,
+  top=6pt,
+  bottom=6pt
+}
+
+% Key observation environment
+\newtcolorbox{keyobservation}{
+  colback=primaryblue!10,
+  colframe=primaryblue,
+  fonttitle=\bfseries,
+  title=Key Observation,
+  arc=2mm,
+  boxrule=1pt,
+  left=6pt,
+  right=6pt,
+  top=6pt,
+  bottom=6pt
+}
+
+% Teacher questions environment (prompts for self-reflection)
+\newtcolorbox{teacherquestions}{
+  colback=backgroundgray,
+  colframe=softgray,
+  fonttitle=\bfseries,
+  title=Questions for You,
+  arc=2mm,
+  boxrule=1pt,
+  left=6pt,
+  right=6pt,
+  top=6pt,
+  bottom=6pt
+}
+
+% Scenario box environment (for classroom vignettes and examples)
+\newtcolorbox{scenariobox}{
+  colback=white,
+  colframe=primaryblue,
+  fonttitle=\bfseries,
+  title=Classroom Moment,
+  arc=2mm,
+  boxrule=1.5pt,
+  left=8pt,
+  right=8pt,
+  top=8pt,
+  bottom=8pt,
+  breakable
+}
+
+% Theory box environment (for formal definitions and frameworks)
+\newtcolorbox{theorybox}[1][]{
+  colback=backgroundgray,
+  colframe=primaryblue,
+  fonttitle=\bfseries,
+  title=#1,
+  arc=2mm,
+  boxrule=1pt,
+  left=6pt,
+  right=6pt,
+  top=6pt,
+  bottom=6pt,
+  breakable
+}

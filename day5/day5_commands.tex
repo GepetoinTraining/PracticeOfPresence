@@ -1,0 +1,235 @@
+% day5_commands.tex - Era-switching commands and helpers
+
+% ============================================================================
+% ERA SWITCHING COMMANDS
+% ============================================================================
+
+% Complete era switch (background + colors + styling)
+\newcommand{\setancientera}{%
+    \ancientbackground%
+    \fancyhead[L]{\textcolor{ancient-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{ancient-accent}{\thepage}}%
+    \titleformat{\section}{\normalfont\Large\bfseries\color{ancient-accent}}{\thesection}{1em}{}%
+    \titleformat{\subsection}{\normalfont\large\bfseries\color{ancient-accent}}{\thesubsection}{1em}{}%
+}
+
+\newcommand{\setmedievalera}{%
+    \medievalbackground%
+    \fancyhead[L]{\textcolor{medieval-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{medieval-accent}{\thepage}}%
+    \titleformat{\section}{\normalfont\Large\bfseries\color{medieval-accent}}{\thesection}{1em}{}%
+    \titleformat{\subsection}{\normalfont\large\bfseries\color{medieval-accent}}{\thesubsection}{1em}{}%
+}
+
+\newcommand{\setearlymodernera}{%
+    \earlymodernbackground%
+    \fancyhead[L]{\textcolor{earlymodern-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{earlymodern-accent}{\thepage}}%
+    \titleformat{\section}{\normalfont\Large\bfseries\color{earlymodern-accent}}{\thesection}{1em}{}%
+    \titleformat{\subsection}{\normalfont\large\bfseries\color{earlymodern-accent}}{\thesubsection}{1em}{}%
+}
+
+\newcommand{\setmidcenturyera}{%
+    \midcenturybackground%
+    \fancyhead[L]{\textcolor{midcentury-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{midcentury-accent}{\thepage}}%
+    \titleformat{\section}{\normalfont\Large\bfseries\color{midcentury-accent}}{\thesection}{1em}{}%
+    \titleformat{\subsection}{\normalfont\large\bfseries\color{midcentury-accent}}{\thesubsection}{1em}{}%
+}
+
+\newcommand{\setmodernera}{%
+    \modernbackground%
+    \fancyhead[L]{\textcolor{modern-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{modern-accent}{\thepage}}%
+    \titleformat{\section}{\normalfont\Large\bfseries\color{modern-accent}}{\thesection}{1em}{}%
+    \titleformat{\subsection}{\normalfont\large\bfseries\color{modern-accent}}{\thesubsection}{1em}{}%
+}
+
+\newcommand{\setdigitalera}{%
+    \digitalbackground%
+    \fancyhead[L]{\textcolor{digital-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{digital-accent}{\thepage}}%
+    \titleformat{\section}{\normalfont\Large\bfseries\color{digital-accent}}{\thesection}{1em}{}%
+    \titleformat{\subsection}{\normalfont\large\bfseries\color{digital-accent}}{\thesubsection}{1em}{}%
+}
+
+\newcommand{\setdreamera}{%
+    \dreambackground%
+    \fancyhead[L]{\textcolor{dream-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{dream-accent}{\thepage}}%
+    \titleformat{\section}{\normalfont\Large\bfseries\color{dream-accent}}{\thesection}{1em}{}%
+    \titleformat{\subsection}{\normalfont\large\bfseries\color{dream-accent}}{\thesubsection}{1em}{}%
+}
+
+\newcommand{\setcontemporaryera}{%
+    \contemporarybackground%
+    \fancyhead[L]{\textcolor{contemporary-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{contemporary-accent}{\thepage}}%
+    \titleformat{\section}{\normalfont\Large\bfseries\color{contemporary-accent}}{\thesection}{1em}{}%
+    \titleformat{\subsection}{\normalfont\large\bfseries\color{contemporary-accent}}{\thesubsection}{1em}{}%
+}
+
+% ============================================================================
+% DIALOGUE COMMAND (for conversations)
+% ============================================================================
+
+\newcommand{\dialogue}[2]{%
+  \vspace{0.5em}
+  \noindent\textbf{#1:} #2
+  \vspace{0.3em}
+}
+
+% ============================================================================
+% DECORATIVE ELEMENTS PER ERA
+% ============================================================================
+
+% Ancient ornamental break
+\newcommand{\ancientbreak}{%
+    \vspace{1em}%
+    \begin{center}%
+    \pgfornament[width=3cm,color=ancient-accent]{75}%
+    \end{center}%
+    \vspace{1em}%
+}
+
+% Medieval ornamental break
+\newcommand{\medievalbreak}{%
+    \vspace{1em}%
+    \begin{center}%
+    \pgfornament[width=4cm,color=medieval-accent]{88}%
+    \end{center}%
+    \vspace{1em}%
+}
+
+% Modern simple break
+\newcommand{\modernbreak}{%
+    \vspace{1em}%
+    \begin{center}%
+    \textcolor{modern-accent}{\rule{0.5\textwidth}{0.4pt}}%
+    \end{center}%
+    \vspace{1em}%
+}
+
+% Digital minimal break
+\newcommand{\digitalbreak}{%
+    \vspace{1em}%
+    \begin{center}%
+    \textcolor{digital-accent}{$\star$ $\star$ $\star$}%
+    \end{center}%
+    \vspace{1em}%
+}
+
+% ============================================================================
+% DROP CAPITAL COMMAND (for chapter openings)
+% ============================================================================
+
+% Ancient/Medieval style drop cap
+\newcommand{\ancientdropcap}[2]{%
+    \lettrine[lines=3, loversize=0.1, findent=0.2em, nindent=0em]{\color{ancient-accent}#1}{#2}%
+}
+
+% Medieval illuminated drop cap
+\newcommand{\medievaldropcap}[2]{%
+    \lettrine[lines=4, loversize=0.15, findent=0.3em, nindent=0em]{\color{medieval-accent}\textbf{#1}}{#2}%
+}
+
+% ============================================================================
+% TEMPORAL TRANSITION EFFECT
+% ============================================================================
+
+% Visual indicator of time shifting
+\newcommand{\timeshift}{%
+    \vspace{2em}%
+    \begin{center}%
+    \textit{\textcolor{gray}{[Time shifts...]}}%
+    \end{center}%
+    \vspace{2em}%
+}
+
+% Dream shimmer effect (textual)
+\newcommand{\dreamshimmer}{%
+    \vspace{1em}%
+    \begin{center}%
+    \textit{\textcolor{dream-accent}{$\sim$ $\sim$ $\sim$}}%
+    \end{center}%
+    \vspace{1em}%
+}
+
+% ============================================================================
+% METHODOLOGICAL SUMMARY BOXES (will use era-specific colors)
+% ============================================================================
+
+% These will be defined in environments.tex with era-aware colors
+
+% ============================================================================
+% HELPER: CHANGE COLORS MID-DOCUMENT
+% ============================================================================
+
+% For chapter 8 where styles morph rapidly
+\newcommand{\quickshift}[1]{%
+    \afterpage{%
+        \csname set#1era\endcsname%
+    }%
+}
+
+% ============================================================================
+% WATERMARK COMMAND
+% ============================================================================
+
+% Automated watermark on every page
+\newcommand{\setwatermark}[2][0.15]{%
+    % #1 = opacity (optional, default 0.15)
+    % #2 = watermark text
+    \AddToShipoutPictureBG{%
+        \AtPageCenter{%
+            \makebox(0,0){%
+                \rotatebox{45}{%
+                    \textcolor{black!#1}{%
+                        \fontsize{80}{96}\selectfont%
+                        \textsf{#2}%
+                    }%
+                }%
+            }%
+        }%
+    }%
+}
+
+% Remove watermark
+\newcommand{\clearwatermark}{%
+    \ClearShipoutPictureBG%
+}
+
+% Era-specific watermarks with appropriate colors
+\newcommand{\ancientwatermark}{%
+    \setwatermark[0.08]{ANTIQUITY}%
+}
+
+\newcommand{\medievalwatermark}{%
+    \setwatermark[0.10]{MEDIEVAL}%
+}
+
+\newcommand{\modernwatermark}{%
+    \setwatermark[0.12]{MODERN}%
+}
+
+\newcommand{\digitalwatermark}{%
+    \setwatermark[0.15]{DIGITAL}%
+}
+% ============================================================================
+% NOTES
+% ============================================================================
+
+% Usage in chapters:
+% - Start of chapter: call \setancientera (or appropriate era)
+% - Use \ancientdropcap for opening paragraphs
+% - Use \ancientbreak or \medievalbreak for section dividers
+% - \timeshift when dream moves through time
+% - \dreamshimmer for ethereal moments
+% Simple custom watermark
+%\setwatermark{DRAFT}
+% Custom watermark with specific opacity
+%\setwatermark[0.20]{CONFIDENTIAL}
+% Era-specific watermark
+%\ancientwatermark
+% Remove watermark
+%\clearwatermark

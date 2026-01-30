@@ -1,0 +1,297 @@
+% day5_environments.tex - Era-aware environments
+
+% ============================================================================
+% IMPORTANT BOX (adapts to current era colors)
+% ============================================================================
+
+\newtcolorbox{important}{
+  enhanced,
+  colback=ancient-box,
+  colframe=ancient-accent,
+  fonttitle=\bfseries,
+  title=Important,
+  arc=2mm,
+  boxrule=1.5pt,
+  left=8pt,
+  right=8pt,
+  top=8pt,
+  bottom=8pt,
+  breakable,
+  before skip=1em,
+  after skip=1em
+}
+
+% ============================================================================
+% REFLECTION BOX (for pause-and-think moments)
+% ============================================================================
+
+\newtcolorbox{reflection}{
+  enhanced,
+  colback=ancient-box,
+  colframe=ancient-accent,
+  fonttitle=\bfseries\itshape,
+  title=Reflection,
+  arc=2mm,
+  boxrule=1.5pt,
+  left=8pt,
+  right=8pt,
+  top=8pt,
+  bottom=8pt,
+  breakable,
+  before skip=1em,
+  after skip=1em
+}
+
+% ============================================================================
+% KEY OBSERVATION BOX
+% ============================================================================
+
+\newtcolorbox{keyobservation}{
+  enhanced,
+  colback=ancient-box,
+  colframe=ancient-accent,
+  fonttitle=\bfseries,
+  title=Key Observation,
+  arc=2mm,
+  boxrule=1.5pt,
+  left=8pt,
+  right=8pt,
+  top=8pt,
+  bottom=8pt,
+  breakable,
+  before skip=1em,
+  after skip=1em
+}
+
+% ============================================================================
+% TEACHER QUESTIONS BOX
+% ============================================================================
+
+\newtcolorbox{teacherquestions}{
+  enhanced,
+  colback=ancient-box,
+  colframe=ancient-accent,
+  fonttitle=\bfseries,
+  title=Questions for You,
+  arc=2mm,
+  boxrule=1.5pt,
+  left=8pt,
+  right=8pt,
+  top=8pt,
+  bottom=8pt,
+  breakable,
+  before skip=1em,
+  after skip=1em
+}
+
+% ============================================================================
+% ERA-SPECIFIC ENVIRONMENT VARIANTS
+% ============================================================================
+
+% Ancient era important box
+\newtcolorbox{ancientimportant}{
+  enhanced,
+  colback=ancient-box,
+  colframe=ancient-accent,
+  fonttitle=\bfseries,
+  title=Important,
+  arc=2mm,
+  boxrule=2pt,
+  left=10pt,
+  right=10pt,
+  top=10pt,
+  bottom=10pt,
+  breakable,
+  overlay={\node[anchor=north west,outer sep=2pt] at (frame.north west) {\pgfornament[width=1cm,color=ancient-accent]{61}};}
+}
+
+% Medieval illuminated box
+\newtcolorbox{medievalimportant}{
+  enhanced,
+  colback=medieval-box,
+  colframe=medieval-accent,
+  fonttitle=\bfseries,
+  title=Important,
+  arc=1mm,
+  boxrule=2.5pt,
+  left=12pt,
+  right=12pt,
+  top=12pt,
+  bottom=12pt,
+  breakable,
+  overlay={%
+    \node[anchor=north west,outer sep=3pt] at (frame.north west) {\pgfornament[width=1.2cm,color=medieval-accent]{63}};%
+    \node[anchor=north east,outer sep=3pt] at (frame.north east) {\pgfornament[width=1.2cm,color=medieval-accent,symmetry=v]{63}};%
+  }
+}
+
+% Modern clean box
+\newtcolorbox{modernimportant}{
+  enhanced,
+  colback=modern-box,
+  colframe=modern-accent,
+  fonttitle=\bfseries,
+  title=Important,
+  sharp corners,
+  boxrule=1pt,
+  left=8pt,
+  right=8pt,
+  top=8pt,
+  bottom=8pt,
+  breakable
+}
+
+% Digital minimalist box
+\newtcolorbox{digitalimportant}{
+  enhanced,
+  colback=digital-box,
+  colframe=digital-accent,
+  fonttitle=\bfseries\sffamily,
+  title=Important,
+  sharp corners,
+  boxrule=0.5pt,
+  left=6pt,
+  right=6pt,
+  top=6pt,
+  bottom=6pt,
+  breakable,
+  shadow={2mm}{-1mm}{0mm}{black!20}
+}
+
+% Dream ethereal box
+\newtcolorbox{dreamimportant}{
+  enhanced,
+  colback=dream-box,
+  colframe=dream-accent,
+  fonttitle=\bfseries\itshape,
+  title=Important,
+  arc=3mm,
+  boxrule=1pt,
+  left=10pt,
+  right=10pt,
+  top=10pt,
+  bottom=10pt,
+  breakable,
+  fuzzy halo=1mm with dream-accent!50
+}
+
+% ============================================================================
+% CICERO'S WISDOM BOX (special for this document)
+% ============================================================================
+
+\newtcolorbox{cicerowisdom}{
+  enhanced,
+  colback=ancient-box,
+  colframe=ancient-accent,
+  fonttitle=\bfseries\itshape,
+  title=Cicero's Wisdom,
+  arc=2mm,
+  boxrule=2pt,
+  left=12pt,
+  right=12pt,
+  top=12pt,
+  bottom=12pt,
+  breakable,
+  before skip=1.5em,
+  after skip=1.5em,
+  overlay={\node[anchor=south,outer sep=5pt] at (frame.south) {\pgfornament[width=3cm,color=ancient-accent]{75}};}
+}
+
+% ============================================================================
+% SOCRATIC DIALOGUE BOX
+% ============================================================================
+
+\newtcolorbox{socraticbox}{
+  enhanced,
+  colback=ancient-box!50,
+  colframe=ancient-accent,
+  fonttitle=\bfseries\itshape,
+  title=Socratic Dialogue,
+  arc=2mm,
+  boxrule=1.5pt,
+  left=10pt,
+  right=10pt,
+  top=10pt,
+  bottom=10pt,
+  breakable,
+  before skip=1em,
+  after skip=1em
+}
+
+% ============================================================================
+% METHODOLOGY SUMMARY BOX (adapts per era)
+% ============================================================================
+
+% Will appear different depending on which era's method is being discussed
+
+\newtcolorbox{methodbox}[1][Ancient]{
+  enhanced,
+  colback=#1-box,
+  colframe=#1-accent,
+  fonttitle=\bfseries,
+  title=Methodology Summary,
+  arc=2mm,
+  boxrule=1.5pt,
+  left=10pt,
+  right=10pt,
+  top=10pt,
+  bottom=10pt,
+  breakable,
+  before skip=1.5em,
+  after skip=1.5em
+}
+
+% ============================================================================
+% TIME PERIOD INDICATOR BOX (meta-textual element)
+% ============================================================================
+
+\newtcolorbox{timeperiod}[1]{
+  enhanced,
+  colback=gray!10,
+  colframe=gray!50,
+  fonttitle=\bfseries\itshape\small,
+  title=Time Period: #1,
+  sharp corners,
+  boxrule=0.5pt,
+  left=6pt,
+  right=6pt,
+  top=4pt,
+  bottom=4pt,
+  width=0.4\textwidth,
+  before skip=0.5em,
+  after skip=0.5em
+}
+
+% ============================================================================
+% DREAM SEQUENCE BOX (for italicized dream narration)
+% ============================================================================
+
+\newtcolorbox{dreamsequence}{
+  enhanced,
+  colback=dream-box,
+  colframe=dream-accent,
+  fonttitle=\itshape,
+  notitle,
+  arc=3mm,
+  boxrule=0.8pt,
+  left=15pt,
+  right=15pt,
+  top=10pt,
+  bottom=10pt,
+  breakable,
+  before skip=1em,
+  after skip=1em,
+  fuzzy halo=0.5mm with dream-accent!30
+}
+
+% ============================================================================
+% NOTES
+% ============================================================================
+
+% Usage:
+% - Use standard environments (important, reflection, keyobservation) for most content
+% - Use era-specific variants (ancientimportant, medievalimportant, etc.) for visual emphasis
+% - Use cicerowisdom for Cicero's key teachings
+% - Use socraticbox for highlighting Socratic method moments
+% - Use dreamsequence for dream narration passages
+% - Use timeperiod to mark transitions between eras

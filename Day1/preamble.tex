@@ -1,0 +1,62 @@
+% preamble.tex - Package loading and document setup
+
+% Encoding and fonts
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage{english}
+
+% Page layout
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.15}
+
+% Typography
+\usepackage{microtype}
+\usepackage{titlesec}
+
+% Colors
+\usepackage{xcolor}
+\definecolor{primarycolor}{RGB}{41, 128, 185}
+\definecolor{warningcolor}{RGB}{230, 126, 34}
+\definecolor{emphasiscolor}{RGB}{52, 73, 94}
+\definecolor{lightgray}{RGB}{236, 240, 241}
+
+% Graphics and boxes
+\usepackage{graphicx}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable, skins}
+
+% Lists and spacing
+\usepackage{enumitem}
+\setlist{itemsep=0.3em, parsep=0.2em}
+
+% Headers and footers
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape Difficult Conversations in Teaching}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Table of contents styling
+\usepackage{tocloft}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsecpagefont}{\bfseries}
+
+% Section title formatting
+\titleformat{\section}
+  {\Large\bfseries\color{primarycolor}}
+  {\thesection}{1em}{}
+  
+\titleformat{\subsection}
+  {\large\bfseries\color{emphasiscolor}}
+  {\thesubsection}{1em}{}
+
+% Hyperlinks
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primarycolor,
+    urlcolor=primarycolor,
+    citecolor=primarycolor
+}

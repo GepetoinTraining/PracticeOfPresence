@@ -1,0 +1,128 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{Dear Future Teacher}{1}{chapter*.1}%
+\contentsline {part}{I\hspace {1em}Day 1: Difficult Conversations in Teaching}{7}{part.1}%
+\contentsline {chapter}{\numberline {1}Introduction to Difficult Conversations}{9}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Purpose of This Guide}{9}{section.1.1}%
+\contentsline {section}{\numberline {1.2}How to Use These Scenarios}{9}{section.1.2}%
+\contentsline {section}{\numberline {1.3}What These Scenarios Test}{9}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Scenario 1: The Overcommitted Disappearing Act}{11}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Scenario 2: The Perfectionist Shutdown}{12}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Scenario 3: The Social Butterfly Who Never Lands}{14}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Scenario 4: The Silent Negotiator}{16}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Scenario 5: The Talented Procrastinator}{18}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Scenario 6: The Chronic Complainer}{20}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Scenario 7: The Group Project Ghost}{22}{section.1.10}%
+\contentsline {section}{\numberline {1.11}Scenario 8: The Excuse Encyclopedia}{24}{section.1.11}%
+\contentsline {section}{\numberline {1.12}Scenario 9: The Comparison Trap}{26}{section.1.12}%
+\contentsline {section}{\numberline {1.13}Scenario 10: The ``I Already Know This'' Skipper}{28}{section.1.13}%
+\contentsline {section}{\numberline {1.14}Using AI as Your Teaching Tutor}{30}{section.1.14}%
+\contentsline {subsection}{\numberline {1.14.1}Why Learn to Use AI for Teaching Development?}{30}{subsection.1.14.1}%
+\contentsline {subsection}{\numberline {1.14.2}The Wrong Way to Use AI}{30}{subsection.1.14.2}%
+\contentsline {subsection}{\numberline {1.14.3}The Right Way to Use AI: A Structured Approach}{30}{subsection.1.14.3}%
+\contentsline {subsubsection}{Step 1: Analyze the Scenario First (Do Your Own Thinking)}{30}{subsubsection*.2}%
+\contentsline {subsubsection}{Step 2: Present Your Analysis to AI for Critique}{30}{subsubsection*.3}%
+\contentsline {subsubsection}{Step 3: Push Back and Iterate}{31}{subsubsection*.4}%
+\contentsline {subsubsection}{Step 4: Role-Play the Difficult Moments}{31}{subsubsection*.5}%
+\contentsline {subsection}{\numberline {1.14.4}Evaluating AI Feedback: What to Trust}{32}{subsection.1.14.4}%
+\contentsline {subsection}{\numberline {1.14.5}Sample Exchange: Learning from Good AI Interaction}{32}{subsection.1.14.5}%
+\contentsline {subsection}{\numberline {1.14.6}Red Flags: When AI Feedback Is Unhelpful}{32}{subsection.1.14.6}%
+\contentsline {subsection}{\numberline {1.14.7}Practice Exercise: Giving Feedback Instructions to AI}{33}{subsection.1.14.7}%
+\contentsline {subsection}{\numberline {1.14.8}What Good Feedback Looks Like}{34}{subsection.1.14.8}%
+\contentsline {subsection}{\numberline {1.14.9}Common Mistakes Young Teachers Make (That AI Can Help You Avoid)}{34}{subsection.1.14.9}%
+\contentsline {subsection}{\numberline {1.14.10}Beyond This Training: Building Your AI Tutoring Practice}{35}{subsection.1.14.10}%
+\contentsline {subsection}{\numberline {1.14.11}Final Reflection}{35}{subsection.1.14.11}%
+\contentsline {subsection}{\numberline {1.14.12}Your Next Steps}{35}{subsection.1.14.12}%
+\contentsline {part}{II\hspace {1em}Day 2: Psychology in the Classroom}{37}{part.2}%
+\contentsline {chapter}{The Journey of Alex: From Student to Teacher}{39}{chapter*.6}%
+\contentsline {subsection}{\numberline {1.14.13}Part I: The Ordinary World}{40}{subsection.1.14.13}%
+\contentsline {subsection}{\numberline {1.14.14}Part II: The Call to Adventure}{44}{subsection.1.14.14}%
+\contentsline {subsection}{\numberline {1.14.15}Part III: Trials and Transformation}{49}{subsection.1.14.15}%
+\contentsline {subsection}{\numberline {1.14.16}Part IV: Stepping Into the Role}{54}{subsection.1.14.16}%
+\contentsline {subsection}{\numberline {1.14.17}Part V: The Return—Teaching What You've Learned}{59}{subsection.1.14.17}%
+\contentsline {part}{III\hspace {1em}Day 3: The Craft of Teaching Communication}{65}{part.3}%
+\contentsline {chapter}{Before We Begin}{67}{chapter*.7}%
+\contentsline {chapter}{\numberline {2}The Voice That Carries Meaning}{69}{chapter.2}%
+\contentsline {section}{\numberline {2.1}What Your Voice Does Beyond Words}{69}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}The Three Dimensions of Voice}{69}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Volume as a Teaching Tool}{69}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Tone as Emotional Scaffolding}{70}{subsection.2.1.3}%
+\contentsline {subsection}{\numberline {2.1.4}Pace as Cognitive Load Management}{70}{subsection.2.1.4}%
+\contentsline {subsection}{\numberline {2.1.5}Practice: The Voice Journal}{71}{subsection.2.1.5}%
+\contentsline {chapter}{\numberline {3}The Power of Silence}{73}{chapter.3}%
+\contentsline {section}{\numberline {3.1}What Happens in the Pause}{73}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}The Three Types of Productive Silence}{73}{subsection.3.1.1}%
+\contentsline {subsubsection}{Processing Silence}{73}{subsubsection*.8}%
+\contentsline {subsubsection}{Reflective Silence}{73}{subsubsection*.9}%
+\contentsline {subsubsection}{Dramatic Silence}{74}{subsubsection*.10}%
+\contentsline {subsection}{\numberline {3.1.2}How to Hold Silence Without Breaking}{74}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}When to Break Your Own Silence}{74}{subsection.3.1.3}%
+\contentsline {chapter}{\numberline {4}The Board as a Second Teacher}{77}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Why the Whiteboard Matters}{77}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}The Two Modes of Board Work}{77}{subsection.4.1.1}%
+\contentsline {subsubsection}{Exposing: Revealing Pre-Planned Information}{77}{subsubsection*.11}%
+\contentsline {subsubsection}{Inducing: Capturing Emergent Understanding}{77}{subsubsection*.12}%
+\contentsline {subsection}{\numberline {4.1.2}Visual Hierarchy: What to Emphasize}{78}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}The Progressive Reveal}{78}{subsection.4.1.3}%
+\contentsline {subsection}{\numberline {4.1.4}The Geography of Your Board}{79}{subsection.4.1.4}%
+\contentsline {subsection}{\numberline {4.1.5}The Erasing Problem}{79}{subsection.4.1.5}%
+\contentsline {chapter}{\numberline {5}Making the Complex Accessible}{81}{chapter.5}%
+\contentsline {section}{\numberline {5.1}The Art of Simplification}{81}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}What Makes Concepts Hard?}{81}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}The Ladder of Abstraction}{81}{subsection.5.1.2}%
+\contentsline {subsection}{\numberline {5.1.3}Narrative Artifacts: Teaching Through Story}{82}{subsection.5.1.3}%
+\contentsline {subsubsection}{Building a Narrative Artifact}{82}{subsubsection*.13}%
+\contentsline {subsection}{\numberline {5.1.4}The Analogy Test}{83}{subsection.5.1.4}%
+\contentsline {subsection}{\numberline {5.1.5}Simplification as Respect}{84}{subsection.5.1.5}%
+\contentsline {chapter}{\numberline {6}Storytelling as Pedagogy}{85}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Why Stories Teach}{85}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}What Stories Do That Explanations Don't}{85}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}The Three Functions of Pedagogical Storytelling}{85}{subsection.6.1.2}%
+\contentsline {subsubsection}{1. Stories Build Emotional Connection}{85}{subsubsection*.14}%
+\contentsline {subsubsection}{2. Stories Model Thinking Processes}{86}{subsubsection*.15}%
+\contentsline {subsubsection}{3. Stories Provide Retrieval Structures}{86}{subsubsection*.16}%
+\contentsline {subsection}{\numberline {6.1.3}Empathy as a Teaching Stance}{86}{subsection.6.1.3}%
+\contentsline {subsection}{\numberline {6.1.4}The Personal Story: When to Use Your Own Experience}{86}{subsection.6.1.4}%
+\contentsline {subsection}{\numberline {6.1.5}Crafting a Pedagogical Story}{87}{subsection.6.1.5}%
+\contentsline {chapter}{\numberline {7}The Language of Teaching}{89}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Every Word Is a Choice}{89}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}The Fourth Grade Rule}{89}{subsection.7.1.1}%
+\contentsline {subsection}{\numberline {7.1.2}When to Apply the Fourth Grade Rule}{89}{subsection.7.1.2}%
+\contentsline {subsection}{\numberline {7.1.3}When to Ignore the Fourth Grade Rule}{90}{subsection.7.1.3}%
+\contentsline {subsection}{\numberline {7.1.4}The Vocabulary Sandwich}{90}{subsection.7.1.4}%
+\contentsline {subsection}{\numberline {7.1.5}Register: The Social Dimension of Language}{91}{subsection.7.1.5}%
+\contentsline {subsection}{\numberline {7.1.6}The Danger of Oversimplification}{91}{subsection.7.1.6}%
+\contentsline {subsection}{\numberline {7.1.7}Building Academic Language Progressively}{91}{subsection.7.1.7}%
+\contentsline {subsection}{\numberline {7.1.8}The Clarity Test}{92}{subsection.7.1.8}%
+\contentsline {chapter}{Putting It All Together}{95}{chapter*.17}%
+\contentsline {part}{IV\hspace {1em}Day 4: Theater \& Performance}{99}{part.4}%
+\contentsline {chapter}{Prologue: The Empty Stage}{101}{chapter*.18}%
+\contentsline {chapter}{Act: Rehearsal}{103}{chapter*.19}%
+\contentsline {section}{First Day of Rehearsal}{103}{section*.20}%
+\contentsline {section}{Blocking and Movement}{106}{section*.20}%
+\contentsline {section}{Voice and Body Together}{109}{section*.20}%
+\contentsline {section}{Character Work: Finding Your Persona}{112}{Item.87}%
+\contentsline {section}{Dress Rehearsal}{115}{Item.87}%
+\contentsline {chapter}{Act: Opening Night}{117}{chapter*.21}%
+\contentsline {section}{Call Time}{117}{section*.22}%
+\contentsline {section}{Performance (Alex's First Lesson)}{119}{section*.22}%
+\contentsline {section}{Notes}{121}{Item.92}%
+\contentsline {chapter}{Act: The Run}{123}{chapter*.23}%
+\contentsline {section}{Matinee for Children (Ages 4-8)}{123}{section*.24}%
+\contentsline {section}{Evening Show (Ages 15-20)}{126}{section*.24}%
+\contentsline {section}{Late Night Performance (Ages 21-29)}{129}{section*.24}%
+\contentsline {section}{Finding Your Show}{132}{section*.24}%
+\contentsline {chapter}{Epilogue: The Stage Waits}{135}{chapter*.25}%
+\contentsline {part}{V\hspace {1em}Day 5: Meta-Methodology}{137}{part.5}%
+\contentsline {chapter}{Prologue: The Agora}{139}{chapter*.26}%
+\contentsline {chapter}{\numberline {8}Meeting Cicero}{141}{chapter.8}%
+\contentsline {chapter}{\numberline {9}The Grammar-Translation Method: The Monastery}{147}{chapter.9}%
+\contentsline {chapter}{\numberline {10}The Direct Method: The Immersion Classroom}{155}{chapter.10}%
+\contentsline {chapter}{\numberline {11}The Audio-Lingual Method: The Language Laboratory}{163}{chapter.11}%
+\contentsline {chapter}{\numberline {12}The Communicative Approach: The Living Classroom}{173}{chapter.12}%
+\contentsline {chapter}{\numberline {13}Task-Based Learning: The Project Classroom}{181}{chapter.13}%
+\contentsline {chapter}{\numberline {14}The Post-Method Era: The Teacher's Choice}{191}{chapter.14}%
+\contentsline {chapter}{\numberline {15}The Greek Montage: Transfer and Acceleration}{199}{chapter.15}%
+\contentsline {chapter}{\numberline {16}Return to Socrates: The Circle Closes}{205}{chapter.16}%
+\contentsline {chapter}{Epilogue: The Classroom}{213}{chapter*.27}%
+\contentsline {part}{VI\hspace {1em}Conclusion: To the Teacher You're Becoming}{215}{part.6}%
+\contentsline {chapter}{To the Teacher You're Becoming}{217}{chapter*.28}%

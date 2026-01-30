@@ -1,0 +1,57 @@
+% psychology_commands.tex - Additional commands for psychology module
+
+% Story break visual separator
+\newcommand{\storybreak}{%
+    \vspace{1em}
+    \begin{center}
+    \textcolor{primarycolor}{$\star$ $\star$ $\star$}
+    \end{center}
+    \vspace{1em}
+}
+
+% Theory marker
+\newcommand{\theorymarker}{%
+    \vspace{0.5em}
+    \noindent\textcolor{emphasiscolor}{\rule{0.3\textwidth}{0.5pt}}
+    \vspace{0.5em}
+}
+
+% QR resource box command
+\newcommand{\qrresource}[2]{%
+    \begin{tcolorbox}[
+        colback=primarycolor!5,
+        colframe=primarycolor,
+        arc=2mm,
+        boxrule=0.5pt,
+        left=8pt,
+        right=8pt,
+        top=6pt,
+        bottom=6pt,
+        width=0.45\textwidth
+    ]
+    \small
+    \textbf{�� Resource:} #1\\
+    \textcolor{primarycolor}{\texttt{#2}}\\
+    \textit{Scan QR code for more information}
+    \end{tcolorbox}
+}
+
+% Chapter age marker
+\newcommand{\agemarker}[1]{%
+    \begin{center}
+    \textcolor{warningcolor}{\large\textbf{Ages #1}}
+    \end{center}
+    \vspace{0.5em}
+}
+
+% Key concept highlight
+\newcommand{\keyconcept}[1]{%
+    \textcolor{emphasiscolor}{\textbf{#1}}
+}
+
+% Alex's internal thought
+\newcommand{\alexthinks}[1]{%
+    \vspace{0.3em}
+    \noindent\textit{\textcolor{emphasiscolor}{Alex thinks: ``#1''}}
+    \vspace{0.3em}
+}

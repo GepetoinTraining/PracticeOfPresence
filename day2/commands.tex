@@ -1,0 +1,48 @@
+% commands.tex - Custom commands for document
+
+% Scenario numbering
+\newcounter{scenariocounter}
+\setcounter{scenariocounter}{1}
+
+% Scenario title command
+\newcommand{\scenariotitle}[1]{%
+    \section{Scenario \arabic{scenariocounter}: #1}
+    \addtocounter{scenariocounter}{1}
+}
+
+% Student profile header
+\newcommand{\studentprofile}[2]{%
+    \subsection*{Student Profile: #1, #2 years old}
+}
+
+% Important callout command
+\newcommand{\important}[1]{%
+    \begin{tcolorbox}[
+        colback=warningcolor!10,
+        colframe=warningcolor,
+        arc=2mm,
+        boxrule=0.5pt,
+        left=8pt,
+        right=8pt,
+        top=8pt,
+        bottom=8pt
+    ]
+    \textbf{Important:} #1
+    \end{tcolorbox}
+}
+
+% Reflection prompt command
+\newcommand{\reflection}[1]{%
+    \begin{tcolorbox}[
+        colback=primarycolor!5,
+        colframe=primarycolor,
+        arc=2mm,
+        boxrule=0.5pt,
+        left=8pt,
+        right=8pt,
+        top=8pt,
+        bottom=8pt
+    ]
+    \textbf{Reflect:} #1
+    \end{tcolorbox}
+}

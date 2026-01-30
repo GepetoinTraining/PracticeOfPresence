@@ -1,0 +1,527 @@
+% main.tex - The Practice of Presence: Complete Teacher Training Book
+% Unified document compiling all five days of training
+%
+% Compile with: xelatex main.tex (requires XeLaTeX for fontspec)
+
+\documentclass[11pt,a4paper]{book}
+
+% Load unified preamble
+\input{preamble}
+
+% Load unified commands
+\input{commands}
+
+% Load unified environments
+\input{environments}
+
+\begin{document}
+
+% ============================================================================
+% COVER PAGE
+% ============================================================================
+
+\thispagestyle{empty}
+
+% Background image
+\AddToShipoutPictureBG*{\includegraphics[width=\paperwidth,height=\paperheight]{cover/cover_background.png}}
+
+% Semi-transparent overlay for text readability
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[overlayblue, opacity=0.3] (current page.south west) rectangle (current page.north east);
+\end{tikzpicture}
+
+% Cover text
+\vspace*{6cm}
+\begin{center}
+
+{\Huge\bfseries\color{white}
+THE PRACTICE OF PRESENCE
+}
+
+\vspace{1cm}
+
+{\LARGE\color{white}
+Five Days of Teacher Formation
+}
+
+\vspace{3cm}
+
+{\Large\color{white}
+By
+}
+
+\vspace{0.5cm}
+
+{\Large\bfseries\color{white}
+Pedro Henrique Correa Garcia
+}
+
+\vspace{0.3cm}
+
+{\large\itshape\color{white}
+Diretor e Sócio-Proprietário\\
+Phenom Vila Nova, KNN Joinville América
+}
+
+\vspace{0.5cm}
+
+{\Large\color{white}
+and
+}
+
+\vspace{0.5cm}
+
+{\Large\bfseries\color{white}
+Claude
+}
+
+\vspace{0.3cm}
+
+{\large\itshape\color{white}
+Teacher, AI, Fellow Traveler in the Work of Helping Others Learn
+}
+
+\vspace{3cm}
+
+{\large\color{white}
+An Intensive Training for Young Language Teachers
+}
+
+\vspace{1cm}
+
+{\normalsize\color{white}
+Joinville, Santa Catarina, Brasil\\
+2025
+}
+
+\end{center}
+
+\clearpage
+
+% Back cover / epigraph page
+\thispagestyle{empty}
+\vspace*{8cm}
+\begin{center}
+{\Large\itshape
+"The students are waiting.\\
+They need you—not a perfect version of you,\\
+but the actual you, willing to learn and grow and try."
+}
+\end{center}
+
+\clearpage
+
+% ============================================================================
+% FRONT MATTER
+% ============================================================================
+
+\frontmatter
+\tableofcontents
+\clearpage
+
+% ============================================================================
+% INTRODUCTION
+% ============================================================================
+
+\mainmatter
+
+\input{introduction/introduction}
+
+% ============================================================================
+% DAY 1: DIFFICULT CONVERSATIONS
+% ============================================================================
+
+\part{Day 1: Difficult Conversations in Teaching}
+
+\chapter{Introduction to Difficult Conversations}
+
+\section{Purpose of This Guide}
+
+This training material is designed to help you navigate one of the most challenging aspects of teaching: having direct, honest conversations with students who aren't meeting their potential. These conversations are difficult because they require you to balance care with accountability, empathy with standards, and support with challenge.
+
+\section{How to Use These Scenarios}
+
+Each scenario presents a detailed student profile and situation. Your task is to:
+
+\begin{enumerate}
+    \item Read the scenario carefully, paying attention to patterns rather than isolated incidents
+    \item Identify the core issue (which may not be what appears on the surface)
+    \item Determine where the student needs to focus their energy and effort
+    \item Plan how you would open and conduct this conversation
+    \item Consider potential student reactions and how you'd respond
+\end{enumerate}
+
+\begin{important}
+Do not jump to solutions immediately. Sit with the complexity of each situation. The best conversations come from understanding, not from scripts.
+\end{important}
+
+\section{What These Scenarios Test}
+
+These cases challenge you to develop:
+\begin{itemize}
+    \item Pattern recognition over single-incident reaction
+    \item Root cause analysis (behavior vs. underlying issue)
+    \item Communication strategies that maintain dignity
+    \item Boundary-setting skills
+    \item Self-awareness about your own age and authority
+\end{itemize}
+
+\newpage
+
+% Load all case studies from Day1 folder
+\input{Day1/cases/case1}
+\newpage
+\input{Day1/cases/case2}
+\newpage
+\input{Day1/cases/case3}
+\newpage
+\input{Day1/cases/case4}
+\newpage
+\input{Day1/cases/case5}
+\newpage
+\input{Day1/cases/case6}
+\newpage
+\input{Day1/cases/case7}
+\newpage
+\input{Day1/cases/case8}
+\newpage
+\input{Day1/cases/case9}
+\newpage
+\input{Day1/cases/case10}
+
+% AI Tutoring Guide
+\newpage
+\input{Day1/ai_tutoring_guide}
+
+% ============================================================================
+% DAY 2: PSYCHOLOGY IN THE CLASSROOM
+% ============================================================================
+
+\part{Day 2: Psychology in the Classroom}
+
+\chapter*{The Journey of Alex: From Student to Teacher}
+\addcontentsline{toc}{chapter}{The Journey of Alex: From Student to Teacher}
+
+\begin{center}
+    \vspace*{1cm}
+    
+    {\Large\itshape Understanding Psychology in the Classroom}
+    
+    \vspace{1cm}
+    
+    {\normalsize A hero's journey through psychological development\\
+    Exploring Psychoanalysis, Cognitive Behavioral Theory, and Psychodrama\\
+    For young educators ages 16-22}
+    
+    \vspace*{1cm}
+\end{center}
+
+\input{day2/journey/intro}
+\input{day2/journey/part1_formation}
+\newpage
+\input{day2/journey/part2_adventure}
+\newpage
+\input{day2/journey/part3_transformation}
+\newpage
+\input{day2/journey/part4_role}
+\newpage
+\input{day2/journey/part5_return}
+
+% ============================================================================
+% DAY 3: THE CRAFT OF TEACHING COMMUNICATION
+% ============================================================================
+
+\part{Day 3: The Craft of Teaching Communication}
+
+% Include all Day 3 content from the extracted content file
+\input{day3/content}
+
+% ============================================================================
+% DAY 4: THEATER & PERFORMANCE
+% ============================================================================
+
+\part{Day 4: Theater \& Performance}
+
+\chapter*{Prologue: The Empty Stage}
+\addcontentsline{toc}{chapter}{Prologue: The Empty Stage}
+
+\begin{stagenarrator}
+I am a stage.
+
+Not Broadway. Not the opera house. Something humbler, more essential.
+
+I am a classroom floor. A teaching space. The few square meters where you will stand, day after day, performing the most important show there is: \textbf{helping someone learn what they didn't know before.}
+
+I have held thousands of teachers. Beginners trembling on their first day. Masters who move across me like dancers, every gesture purposeful. I have seen brilliant lessons and terrible ones. I have felt confidence and terror, inspiration and exhaustion.
+
+And I have learned something that I need to tell you:
+
+\textbf{Teaching is performance. But it is not pretending.}
+\end{stagenarrator}
+
+\vspace{1em}
+
+You are about to read a play. It follows teachers learning to perform—learning to embody the teacher their students need, learning to use their bodies and voices as instruments, learning to survive the psychological weight of being on stage all day.
+
+But this is not a play you watch. This is a play you will \textit{live}.
+
+Because soon—very soon—you will step onto a stage like me. And I want you to be ready.
+
+\begin{important}
+\textbf{How to read this document:}
+
+This is written as a theatrical script. You'll see:
+\begin{itemize}
+\item \textit{Stage directions in italics}
+\item \textbf{CHARACTERS speaking in dialogue}
+\item The Stage narrating in special gray boxes
+\item Pedagogical commentary woven throughout
+\end{itemize}
+
+Read it as a play. But also: imagine yourself in it. You are every character. You are learning what they learn.
+\end{important}
+
+\begin{stagenarrator}
+The curtain rises on a rehearsal room. Five young teachers—Alex, Marina, Dudu, Sofia, and Thiago—are about to learn what it means to perform teaching.
+
+I am beneath their feet, waiting.
+
+Let us begin.
+\end{stagenarrator}
+
+\newpage
+
+% Include the three acts from Day 4
+\input{day4/acts/act1}
+\input{day4/acts/act2}
+\input{day4/acts/act3}
+
+% Epilogue
+\chapter*{Epilogue: The Stage Waits}
+\addcontentsline{toc}{chapter}{Epilogue: The Stage Waits}
+
+\begin{stagenarrator}
+I am still here. I am always here.
+
+Long after you close this document, I will be waiting. Beneath your feet, holding you up, witnessing your growth.
+
+I have seen teachers burn out in their first year. I have seen teachers find their voice and become extraordinary. I have seen timid first-day performers transform into confident masters of their craft.
+
+The difference is not talent. The difference is persistence, reflection, and willingness to adapt.
+
+You will have terrible days. Days when you leave me feeling like a failure, like you chose the wrong profession. On those days, remember:
+
+\textbf{Every performer has bad shows. That doesn't make you a bad performer.}
+
+You will also have transcendent days. Days when everything clicks, when you feel the energy of the room aligning, when students learn something profound and you \textit{know} you made that happen. On those days, remember:
+
+\textbf{You earned this. This is your craft. This is why you trained.}
+
+But most days will be neither terrible nor transcendent. Most days will be simply... teaching. Showing up, performing your role, doing the work. And that's okay. Great teaching is built on hundreds of ordinary days done well.
+\end{stagenarrator}
+
+\vspace{2em}
+
+\begin{center}
+\textbf{What I Want You to Know}
+\end{center}
+
+\begin{stagenarrator}
+\begin{itemize}
+\item The stage is not your enemy. It is your partner.
+\item Performance is not pretending. It is embodied authenticity.
+\item Your teaching persona will evolve. Let it.
+\item Some audiences will love you. Some won't. Teach them both well.
+\item Movement matters. Voice matters. Silence matters. Presence matters.
+\item You will forget things. You will stumble. You will have awkward moments. So does everyone.
+\item The students won't remember every lesson. But they'll remember how you made them feel.
+\item Teaching is exhausting because you're performing emotional labor all day. This is normal. Rest.
+\item Your first year is survival. Your second year is refinement. Your third year, you start to fly.
+\item But even in year twenty, you'll still get nervous sometimes. And that's okay.
+\end{itemize}
+\end{stagenarrator}
+
+\vspace{2em}
+
+\begin{center}
+\textbf{What You Should Do Now}
+\end{center}
+
+\begin{important}
+Before your first day teaching:
+
+\begin{enumerate}
+\item Visit your classroom when it's empty. Stand in different positions. Feel the space.
+\item Practice entering the room three different ways. Notice how each feels.
+\item Choose your first-day outfit carefully—it's part of your costume.
+\item Plan your opening line. Rehearse it until it feels natural.
+\item Accept that you'll be nervous. That's appropriate.
+\item Remember: your students want you to succeed. They're rooting for you.
+\item Plant your feet. Breathe. Begin.
+\end{enumerate}
+\end{important}
+
+\vspace{2em}
+
+\begin{stagenarrator}
+Tomorrow, you step onto a stage like me.
+
+You will stand where thousands have stood before you. You will face students who need you to be present, authentic, and skilled. You will perform the most important show there is: teaching.
+
+And I will be there. Beneath your feet. Holding you up. Witnessing your performance.
+
+Make it good.
+
+Not perfect. Just good. Present. Real.
+
+\textit{The curtain rises when you're ready.}
+
+\textit{Break a leg.}
+\end{stagenarrator}
+
+% ============================================================================
+% DAY 5: META-METHODOLOGY (The Dream of Understanding)
+% ============================================================================
+
+\part{Day 5: Meta-Methodology}
+
+% Reset to contemporary styling for Day 5
+\setcontemporaryera
+
+% Day 5 Prologue
+\chapter*{Prologue: The Agora}
+\addcontentsline{toc}{chapter}{Prologue: The Agora}
+\setancientera
+
+\ancientdropcap{A}{lex fell asleep} thinking about teaching.
+
+It had been a long week—difficult conversations with students, practicing voice modulation, learning to move on stage like it was home. The work of becoming a teacher was exhausting and exhilarating in equal measure.
+
+Tonight, they'd been preparing a lesson on Socratic questioning. How do you teach students to think critically? How do you draw out understanding rather than pour in information?
+
+Sleep came quickly. And with it, the dream.
+
+\vspace{2em}
+
+\textit{Alex stands in bright Mediterranean sunlight.}
+
+\textit{Stone buildings rise around a central marketplace. People in togas and chitons move through the space—buying, selling, arguing, laughing. The air smells of olive oil and bread and dust.}
+
+\textit{This is Athens. Ancient Athens.}
+
+\textit{And there, beneath a colonnade, a cluster of people gathered in a circle. At the center, an older man with a beard, barefoot, plain robes. His face is animated, questioning, alive.}
+
+\textit{Socrates.}
+
+Alex's heart races. This is it—the source, the beginning. The first teacher who asked questions instead of giving answers.
+
+\textit{Alex moves closer, drawn like iron to a magnet. The circle of listeners parts slightly. Alex can see them now: young men, mostly, listening intently. One of them, barely twenty, sits cross-legged on the ground, utterly absorbed.}
+
+\textit{Young Plato.}
+
+Socrates gestures, asking something. The students respond, debate, question back. The dialogue flows like music—call and response, thesis and antithesis, question and deeper question.
+
+And Alex understands... nothing.
+
+\dialogue{SOCRATES}{Τί ἐστιν ἀρετή?}
+
+\textit{What is virtue?}
+
+But Alex doesn't know that. The words are beautiful sounds, utterly opaque.
+
+\begin{important}
+This is the fundamental problem:
+
+Knowledge exists. Wisdom exists. Philosophy, science, literature, history—all of it exists, waiting to be understood.
+
+But it is written in languages. Spoken in languages. Locked behind the door of linguistic access.
+
+\textbf{How do you learn a language you don't know?}
+
+This is the question that has driven language teaching for thousands of years.
+\end{important}
+
+% Day 5 Chapters
+\input{day5/chapters/chapter1}
+\input{day5/chapters/chapter2}
+\input{day5/chapters/chapter3}
+\input{day5/chapters/chapter4}
+\input{day5/chapters/chapter5}
+\input{day5/chapters/chapter6}
+\input{day5/chapters/chapter7}
+\input{day5/chapters/chapter8}
+\input{day5/chapters/chapter9}
+
+% Day 5 Epilogue
+\newpage
+\setdreamera
+\chapter*{Epilogue: The Classroom}
+\addcontentsline{toc}{chapter}{Epilogue: The Classroom}
+
+\dreamshimmer{Alex woke slowly, the dream still vivid. Sunlight streamed through the window of their small apartment in Joinville. The alarm hadn't gone off yet. They lay there, replaying the journey.}
+
+\textit{Socrates. Cicero. The methodologies. The return.}
+
+It had felt so real. The frustration of not understanding. The incremental progress through each method. The moment of finally hearing Socrates' words and understanding them.
+
+And Cicero's final wisdom: \textit{There is no perfect methodology. Only the wisdom to choose what serves the learner in each moment.}
+
+\vspace{2em}
+
+\begin{important}
+\textbf{The Core Principles:}
+
+\begin{enumerate}
+\item \textbf{Know your learners:} Age, goals, background, learning styles matter
+\item \textbf{Know your purpose:} Fluency? Accuracy? Survival language? Academic language?
+\item \textbf{Know your constraints:} Time, resources, class size, institutional requirements
+\item \textbf{Know your methods:} Understand what each approach offers
+\item \textbf{Choose consciously:} Every technique you use should serve a purpose
+\item \textbf{Reflect constantly:} What worked? What didn't? Why? Adjust.
+\end{enumerate}
+
+This is what it means to be a methodologist—not someone who follows a system, but someone who builds their practice on principles, adapted to reality.
+\end{important}
+
+\vspace{2em}
+
+\textbf{There is no perfect methodology.}
+
+\textbf{There are only informed choices, adapted to the learner, serving a purpose, refined through reflection.}
+
+Tomorrow, these young teachers would step into classrooms. They would face real students with real needs. They would make mistakes. They would learn. They would become teachers.
+
+The work of teaching continues.
+
+\vspace{2em}
+
+\begin{center}
+\textit{End of Day 5}\\
+\vspace{1em}
+\textit{End of Teacher Training}\\
+\vspace{2em}
+\textit{Now: Go teach.}\\
+\textit{Make your own methodology.}\\
+\textit{Ask your own questions.}\\
+\vspace{1em}
+\textit{The students are waiting.}
+\end{center}
+
+% Reset styling for conclusion
+\setcontemporaryera
+
+% ============================================================================
+% CONCLUSION
+% ============================================================================
+
+\part{Conclusion: To the Teacher You're Becoming}
+
+\input{conclusion/conclusions}
+
+% ============================================================================
+% BACK MATTER
+% ============================================================================
+
+\backmatter
+
+\end{document}

@@ -1,0 +1,163 @@
+% preamble.tex - Unified package loading and document setup for the complete book
+
+% Font and language setup
+\usepackage{fontspec}
+% Use default fonts or uncomment the line below if you have Linux Libertine installed:
+% \setmainfont{Linux Libertine O}
+\usepackage[english]{babel}
+
+% Page layout
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.15}
+
+% Typography
+\usepackage{microtype}
+\usepackage{parskip}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.8em}
+
+% Colors
+\usepackage{xcolor}
+\definecolor{primarycolor}{RGB}{41, 128, 185}
+\definecolor{primaryblue}{RGB}{41, 128, 185}
+\definecolor{warningcolor}{RGB}{230, 126, 34}
+\definecolor{warningred}{RGB}{231, 76, 60}
+\definecolor{emphasiscolor}{RGB}{52, 73, 94}
+\definecolor{lightgray}{RGB}{236, 240, 241}
+\definecolor{softgray}{RGB}{149, 165, 166}
+\definecolor{accentgreen}{RGB}{39, 174, 96}
+\definecolor{backgroundgray}{RGB}{236, 240, 241}
+\definecolor{overlayblue}{RGB}{41, 128, 185}
+
+% Graphics and figures
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows, positioning, backgrounds}
+\usepackage{eso-pic}
+
+% Tables
+\usepackage{booktabs}
+\usepackage{array}
+
+% Boxes and frames
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{breakable, skins}
+
+% Lists
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*, itemsep=0.3em, parsep=0.2em}
+\setlist[enumerate]{leftmargin=*, itemsep=0.3em, parsep=0.2em}
+
+% Headers and footers
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\leftmark}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Chapter and section formatting
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries\color{primarycolor}}
+  {\chaptertitlename\ \thechapter}{20pt}{\Huge}
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{primarycolor}}
+  {\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{emphasiscolor}}
+  {\thesubsection}{1em}{}
+\titleformat{\part}[display]
+  {\normalfont\Huge\bfseries\centering\color{primarycolor}}
+  {\partname\ \thepart}{20pt}{\Huge}
+
+% Table of contents styling
+\usepackage{tocloft}
+\renewcommand{\cftsecfont}{\bfseries}
+\renewcommand{\cftsecpagefont}{\bfseries}
+
+% Caption formatting
+\usepackage{caption}
+\captionsetup{font=small, labelfont=bf}
+
+% QR codes (optional, for Day 4)
+\usepackage{qrcode}
+
+% Hyperlinks and references (MUST be loaded last before specific adjustments)
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primarycolor,
+    urlcolor=primarycolor,
+    citecolor=primarycolor,
+    pdftitle={The Practice of Presence: Five Days of Teacher Formation},
+    pdfauthor={Pedro Henrique Correa Garcia and Claude}
+}
+
+% ============================================================================
+% DAY 5 SPECIFIC PACKAGES (Temporal/Era styling)
+% ============================================================================
+
+% Drop capitals (illuminated manuscripts)
+\usepackage{lettrine}
+
+% Ornaments and decorations
+\usepackage{pgfornament}
+
+% Page color control
+\usepackage{pagecolor}
+\usepackage{afterpage}
+\usepackage{transparent}
+
+% ============================================================================
+% DAY 5 ERA COLOR PALETTES
+% ============================================================================
+
+% Ancient Era
+\definecolor{ancient-bg}{RGB}{252, 248, 240}
+\definecolor{ancient-text}{RGB}{60, 40, 20}
+\definecolor{ancient-accent}{RGB}{139, 90, 43}
+\definecolor{ancient-box}{RGB}{245, 235, 220}
+
+% Medieval Era
+\definecolor{medieval-bg}{RGB}{245, 238, 225}
+\definecolor{medieval-text}{RGB}{40, 30, 20}
+\definecolor{medieval-accent}{RGB}{120, 40, 40}
+\definecolor{medieval-box}{RGB}{235, 225, 210}
+
+% Early Modern
+\definecolor{earlymodern-bg}{RGB}{250, 248, 245}
+\definecolor{earlymodern-text}{RGB}{30, 30, 30}
+\definecolor{earlymodern-accent}{RGB}{70, 90, 120}
+\definecolor{earlymodern-box}{RGB}{240, 238, 235}
+
+% Mid-Century
+\definecolor{midcentury-bg}{RGB}{248, 248, 248}
+\definecolor{midcentury-text}{RGB}{20, 20, 20}
+\definecolor{midcentury-accent}{RGB}{200, 80, 80}
+\definecolor{midcentury-box}{RGB}{235, 235, 235}
+
+% Modern Era
+\definecolor{modern-bg}{RGB}{255, 255, 255}
+\definecolor{modern-text}{RGB}{0, 0, 0}
+\definecolor{modern-accent}{RGB}{41, 128, 185}
+\definecolor{modern-box}{RGB}{240, 248, 255}
+
+% Digital/Post-Method
+\definecolor{digital-bg}{RGB}{250, 252, 255}
+\definecolor{digital-text}{RGB}{30, 30, 35}
+\definecolor{digital-accent}{RGB}{100, 100, 255}
+\definecolor{digital-box}{RGB}{245, 248, 252}
+
+% Dream/Ethereal
+\definecolor{dream-bg}{RGB}{248, 245, 252}
+\definecolor{dream-text}{RGB}{50, 40, 60}
+\definecolor{dream-accent}{RGB}{150, 120, 180}
+\definecolor{dream-box}{RGB}{242, 238, 248}
+
+% Contemporary
+\definecolor{contemporary-bg}{RGB}{255, 255, 255}
+\definecolor{contemporary-text}{RGB}{0, 0, 0}
+\definecolor{contemporary-accent}{RGB}{41, 128, 185}
+\definecolor{contemporary-box}{RGB}{236, 240, 241}

@@ -1,0 +1,165 @@
+% main.tex - Complete Teacher Training Book (Days 1 & 2)
+\documentclass[11pt,a4paper]{article}
+
+% Load all preamble settings
+\input{preamble}
+
+% Load custom commands
+\input{commands}
+\input{psychology_commands}
+
+% Load custom environments
+\input{environments}
+\input{psychology_environments}
+
+\begin{document}
+
+% ============================================================================
+% MAIN TITLE PAGE - Complete Book
+% ============================================================================
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    
+    {\Huge\bfseries Complete Teacher Training Guide}
+    
+    \vspace{1.5cm}
+    
+    {\Large\itshape Professional Development for New Educators}
+    
+    \vspace{2cm}
+    
+    {\large Five-Day Intensive Program}
+    
+    \vspace{1cm}
+    
+    {\large\today}
+    
+    \vfill
+    
+    {\small Designed for teachers ages 16-22\\
+    Comprehensive training in student engagement, psychology, and pedagogy\\
+    \vspace{0.5em}
+    Days 1-2 Complete}
+    
+\end{titlepage}
+
+% Table of Contents
+\newpage
+\tableofcontents
+\newpage
+
+% ============================================================================
+% DAY 1: DIFFICULT CONVERSATIONS
+% ============================================================================
+
+\part{Day 1: Difficult Conversations in Teaching}
+
+\section{Introduction}
+
+\subsection{Purpose of This Guide}
+
+This training material is designed to help you navigate one of the most challenging aspects of teaching: having direct, honest conversations with students who aren't meeting their potential. These conversations are difficult because they require you to balance care with accountability, empathy with standards, and support with challenge.
+
+\subsection{How to Use These Scenarios}
+
+Each scenario presents a detailed student profile and situation. Your task is to:
+
+\begin{enumerate}
+    \item Read the scenario carefully, paying attention to patterns rather than isolated incidents
+    \item Identify the core issue (which may not be what appears on the surface)
+    \item Determine where the student needs to focus their energy and effort
+    \item Plan how you would open and conduct this conversation
+    \item Consider potential student reactions and how you'd respond
+\end{enumerate}
+
+\begin{important}
+Do not jump to solutions immediately. Sit with the complexity of each situation. The best conversations come from understanding, not from scripts.
+\end{important}
+
+\subsection{What These Scenarios Test}
+
+These cases challenge you to develop:
+\begin{itemize}
+    \item Pattern recognition over single-incident reaction
+    \item Root cause analysis (behavior vs. underlying issue)
+    \item Communication strategies that maintain dignity
+    \item Boundary-setting skills
+    \item Self-awareness about your own age and authority
+\end{itemize}
+
+\newpage
+
+% Load all case studies
+\input{cases/case1}
+\newpage
+\input{cases/case2}
+\newpage
+\input{cases/case3}
+\newpage
+\input{cases/case4}
+\newpage
+\input{cases/case5}
+\newpage
+\input{cases/case6}
+\newpage
+\input{cases/case7}
+\newpage
+\input{cases/case8}
+\newpage
+\input{cases/case9}
+\newpage
+\input{cases/case10}
+
+% AI Tutoring Guide
+\newpage
+\input{ai_tutoring_guide}
+
+% ============================================================================
+% DAY 2: PSYCHOLOGY IN THE CLASSROOM
+% ============================================================================
+
+\newpage
+\part{Day 2: Psychology in the Classroom}
+
+% Second title page for Day 2 (within the document, not titlepage environment)
+\begin{center}
+    \vspace*{2cm}
+    
+    {\Huge\bfseries The Journey of Alex:\\[0.5cm] From Student to Teacher}
+    
+    \vspace{1.5cm}
+    
+    {\Large\itshape Understanding Psychology in the Classroom}
+    
+    \vspace{2cm}
+    
+    {\large Teacher Training Materials - Day 2}
+    
+    \vspace{1cm}
+    
+    \vspace{2cm}
+    
+    {\small A hero's journey through psychological development\\
+    Exploring Psychoanalysis, Cognitive Behavioral Theory, and Psychodrama\\
+    For young educators ages 16-22}
+    
+    \vspace*{2cm}
+\end{center}
+
+\newpage
+
+% The complete Alex's Journey narrative and theory
+\section{The Journey of Alex: From Student to Teacher}
+\input{journey/intro}
+\input{journey/part1_formation}
+\newpage
+\input{journey/part2_adventure}
+\newpage
+\input{journey/part3_transformation}
+\newpage
+\input{journey/part4_role}
+\newpage
+\input{journey/part5_return}
+
+\end{document}

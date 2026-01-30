@@ -1,0 +1,127 @@
+% psychology_environments.tex - Custom environments for psychology module
+
+% Story section environment
+\newtcolorbox{storysection}[1][]{
+    breakable,
+    enhanced,
+    colback=white,
+    colframe=white,
+    arc=0mm,
+    boxrule=0pt,
+    left=0pt,
+    right=0pt,
+    top=5pt,
+    bottom=5pt,
+    before skip=10pt,
+    after skip=10pt,
+    #1
+}
+
+% Theory section environment
+\newtcolorbox{theorysection}[1]{
+    breakable,
+    enhanced,
+    colback=lightgray,
+    colframe=emphasiscolor,
+    arc=2mm,
+    boxrule=0.8pt,
+    left=12pt,
+    right=12pt,
+    top=12pt,
+    bottom=12pt,
+    title={\large\bfseries �� Theory: #1},
+    coltitle=white,
+    colbacktitle=emphasiscolor,
+    attach boxed title to top left={yshift=-3mm, xshift=5mm}
+}
+
+% Alex's reflection environment
+\newtcolorbox{alexreflection}{
+    breakable,
+    enhanced,
+    colback=primarycolor!10,
+    colframe=primarycolor,
+    arc=2mm,
+    boxrule=0.5pt,
+    left=10pt,
+    right=10pt,
+    top=10pt,
+    bottom=10pt,
+    leftrule=3pt,
+    before skip=8pt,
+    after skip=8pt
+}
+
+% Teacher connection environment
+\newtcolorbox{teacherconnection}{
+    breakable,
+    enhanced,
+    colback=warningcolor!10,
+    colframe=warningcolor,
+    arc=2mm,
+    boxrule=0.8pt,
+    left=10pt,
+    right=10pt,
+    top=12pt,
+    bottom=12pt,
+    title={\bfseries �� Connection to Your Teaching},
+    coltitle=white,
+    colbacktitle=warningcolor,
+    attach boxed title to top left={yshift=-3mm, xshift=5mm}
+}
+
+% Psychology deep dive environment
+\newtcolorbox{psychologydeep}[1]{
+    breakable,
+    enhanced,
+    colback=white,
+    colframe=emphasiscolor,
+    arc=2mm,
+    boxrule=1pt,
+    left=12pt,
+    right=12pt,
+    top=12pt,
+    bottom=12pt,
+    title={\bfseries �� Deep Dive: #1},
+    coltitle=white,
+    colbacktitle=emphasiscolor,
+    fonttitle=\small,
+    attach boxed title to top left={yshift=-2.5mm, xshift=5mm}
+}
+
+% Practical application environment
+\newtcolorbox{practicalapplication}{
+    breakable,
+    enhanced,
+    colback=primarycolor!5,
+    colframe=primarycolor,
+    arc=2mm,
+    boxrule=0.8pt,
+    left=10pt,
+    right=10pt,
+    top=12pt,
+    bottom=12pt,
+    title={\bfseries ✨ Apply This in Your Classroom},
+    coltitle=white,
+    colbacktitle=primarycolor,
+    attach boxed title to top left={yshift=-3mm, xshift=5mm}
+}
+
+% Reflection prompt environment
+\newtcolorbox{reflectionprompt}{
+    breakable,
+    enhanced,
+    colback=warningcolor!5,
+    colframe=warningcolor,
+    arc=2mm,
+    boxrule=0.5pt,
+    left=10pt,
+    right=10pt,
+    top=10pt,
+    bottom=10pt,
+    title={\bfseries �� Reflect on Your Journey},
+    coltitle=white,
+    colbacktitle=warningcolor,
+    fonttitle=\small,
+    attach boxed title to top left={yshift=-2.5mm, xshift=5mm}
+}

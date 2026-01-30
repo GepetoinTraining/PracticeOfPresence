@@ -1,0 +1,52 @@
+% day4_commands.tex - Special commands for Day 4 theatrical format
+
+% Act heading
+\newcommand{\act}[1]{%
+  \chapter*{Act \Roman{chapter}: #1}
+  \addcontentsline{toc}{chapter}{Act \Roman{chapter}: #1}
+  \stepcounter{chapter}
+}
+
+% Scene heading
+\newcommand{\scene}[1]{%
+  \section*{Scene: #1}
+  \addcontentsline{toc}{section}{Scene: #1}
+}
+
+% Dialogue format (character name in bold, followed by their lines)
+\newcommand{\dialogue}[2]{%
+  \vspace{0.5em}
+  \noindent\textbf{#1:} #2
+  \vspace{0.3em}
+}
+
+% Stage narrator voice (The Stage speaking directly to reader)
+\newtcolorbox{stagenarratorbox}{
+  colback=softgray!20,
+  colframe=softgray,
+  fonttitle=\bfseries\itshape,
+  title=The Stage Speaks,
+  arc=2mm,
+  boxrule=1.5pt,
+  left=10pt,
+  right=10pt,
+  top=10pt,
+  bottom=10pt,
+  breakable
+}
+
+% Stage narrator as environment
+\newenvironment{stagenarrator}{%
+  \begin{stagenarratorbox}
+  \itshape
+}{%
+  \end{stagenarratorbox}
+}
+
+% Stage narrator inline (for short interjections)
+\newcommand{\stagenarratorinline}[1]{%
+  \textit{\textcolor{softgray}{[The Stage: #1]}}
+}
+
+% Reset chapter counter for Acts (so Act I, Act II, Act III work properly)
+\setcounter{chapter}{0}

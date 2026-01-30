@@ -1,0 +1,62 @@
+% main.tex - Day 2: Psychology in the Classroom
+\documentclass[11pt,a4paper]{article}
+
+% Load all preamble settings
+\input{preamble}
+
+% Load custom commands
+\input{commands}
+\input{psychology_commands}
+
+% Load custom environments
+\input{environments}
+\input{psychology_environments}
+
+\begin{document}
+
+% Title Page
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    
+    {\Huge\bfseries The Journey of Alex:\\[0.5cm] From Student to Teacher}
+    
+    \vspace{1.5cm}
+    
+    {\Large\itshape Understanding Psychology in the Classroom}
+    
+    \vspace{2cm}
+    
+    {\large Teacher Training Materials - Day 2}
+    
+    \vspace{1cm}
+    
+    {\large\today}
+    
+    \vfill
+    
+    {\small A hero's journey through psychological development\\
+    Exploring Psychoanalysis, Cognitive Behavioral Theory, and Psychodrama\\
+    For young educators ages 16-22}
+    
+\end{titlepage}
+
+% Table of Contents
+\newpage
+\tableofcontents
+\newpage
+
+% The complete Alex's Journey narrative and theory
+\section{The Journey of Alex: From Student to Teacher}
+\input{journey/intro}
+\input{journey/part1_formation}
+\newpage
+\input{journey/part2_adventure}
+\newpage
+\input{journey/part3_transformation}
+\newpage
+\input{journey/part4_role}
+\newpage
+\input{journey/part5_return}
+
+\end{document}

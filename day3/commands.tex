@@ -1,0 +1,47 @@
+% commands.tex - Shared commands and counters for all days
+
+% Scenario counter (used in Day 1 primarily, but available everywhere)
+\newcounter{scenariocounter}
+\setcounter{scenariocounter}{1}
+
+% Important box command (used across all days)
+\newcommand{\importantbox}[1]{%
+  \begin{tcolorbox}[
+    colback=warningred!10,
+    colframe=warningred,
+    fonttitle=\bfseries,
+    title=Important,
+    arc=2mm,
+    boxrule=1pt
+  ]
+  #1
+  \end{tcolorbox}
+}
+
+% Reflection box command (used across all days)
+\newcommand{\reflectionbox}[1]{%
+  \begin{tcolorbox}[
+    colback=accentgreen!10,
+    colframe=accentgreen,
+    fonttitle=\bfseries,
+    title=Reflection,
+    arc=2mm,
+    boxrule=1pt
+  ]
+  #1
+  \end{tcolorbox}
+}
+
+% Key observation box command
+\newcommand{\keyobservationbox}[1]{%
+  \begin{tcolorbox}[
+    colback=primaryblue!10,
+    colframe=primaryblue,
+    fonttitle=\bfseries,
+    title=Key Observation,
+    arc=2mm,
+    boxrule=1pt
+  ]
+  #1
+  \end{tcolorbox}
+}

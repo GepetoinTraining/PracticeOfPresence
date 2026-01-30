@@ -1,0 +1,107 @@
+\documentclass[11pt,a4paper]{book}
+
+\usepackage{fontspec}
+\setmainfont{Linux Libertine O}
+\usepackage[brazilian]{babel}
+\usepackage[a4paper, margin=0cm]{geometry}
+\usepackage{graphicx}
+\usepackage{eso-pic}
+\usepackage{xcolor}
+\usepackage{tikz}
+
+\definecolor{covertext}{RGB}{255, 255, 255}
+\definecolor{overlayblue}{RGB}{41, 128, 185}
+
+\begin{document}
+\thispagestyle{empty}
+
+% Background image (to be added)
+% Place your AI-generated image as 'cover_background.png' or 'cover_background.jpg'
+% Uncomment the line below when you have the image:
+\AddToShipoutPictureBG*{\includegraphics[width=\paperwidth,height=\paperheight]{cover_background.png}}
+
+% Semi-transparent overlay for text readability
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[overlayblue, opacity=0.3] (current page.south west) rectangle (current page.north east);
+\end{tikzpicture}
+
+% Cover text
+\vspace*{6cm}
+\begin{center}
+
+{\Huge\bfseries\color{covertext}
+THE PRACTICE OF PRESENCE
+}
+
+\vspace{1cm}
+
+{\LARGE\color{covertext}
+Five Days of Teacher Formation
+}
+
+\vspace{3cm}
+
+{\Large\color{covertext}
+By
+}
+
+\vspace{0.5cm}
+
+{\Large\bfseries\color{covertext}
+Pedro Henrique Correa Garcia
+}
+
+\vspace{0.3cm}
+
+{\large\itshape\color{covertext}
+Diretor e Sócio-Proprietário\\
+Phenom Vila Nova, KNN Joinville América
+}
+
+\vspace{0.5cm}
+
+{\Large\color{covertext}
+and
+}
+
+\vspace{0.5cm}
+
+{\Large\bfseries\color{covertext}
+Claude
+}
+
+\vspace{0.3cm}
+
+{\large\itshape\color{covertext}
+Teacher, AI, Fellow Traveler in the Work of Helping Others Learn
+}
+
+\vspace{3cm}
+
+{\large\color{covertext}
+An Intensive Training for Young Language Teachers
+}
+
+\vspace{1cm}
+
+{\normalsize\color{covertext}
+Joinville, Santa Catarina, Brasil\\
+2025
+}
+
+\end{center}
+
+\clearpage
+
+% Back cover or inside page (optional)
+\thispagestyle{empty}
+\vspace*{8cm}
+\begin{center}
+{\Large\itshape
+"The students are waiting.\\
+They need you—not a perfect version of you,\\
+but the actual you, willing to learn and grow and try."
+}
+\end{center}
+
+\end{document}

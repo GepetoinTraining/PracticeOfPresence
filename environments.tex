@@ -1,0 +1,393 @@
+% environments.tex - Unified custom environments for the complete book
+
+% ============================================================================
+% TEACHER TRAINING ENVIRONMENTS (Day 1 & shared)
+% ============================================================================
+
+% Environment for "What the teacher needs to figure out" sections
+\newtcolorbox{teacherquestions}{
+    breakable,
+    enhanced,
+    colback=lightgray,
+    colframe=emphasiscolor,
+    arc=3mm,
+    boxrule=0.8pt,
+    left=10pt,
+    right=10pt,
+    top=12pt,
+    bottom=12pt,
+    title={\large\bfseries What the teacher needs to figure out:},
+    coltitle=white,
+    colbacktitle=emphasiscolor,
+    attach boxed title to top left={yshift=-3mm, xshift=5mm}
+}
+
+% Environment for key observations
+\newtcolorbox{keyobservation}{
+    breakable,
+    enhanced,
+    colback=primarycolor!5,
+    colframe=primarycolor,
+    arc=2mm,
+    boxrule=0.5pt,
+    left=8pt,
+    right=8pt,
+    top=8pt,
+    bottom=8pt,
+    leftrule=3pt
+}
+
+% Environment for teaching tips
+\newtcolorbox{teachingtip}{
+    breakable,
+    enhanced,
+    colback=white,
+    colframe=primarycolor,
+    arc=2mm,
+    boxrule=1pt,
+    left=10pt,
+    right=10pt,
+    top=10pt,
+    bottom=10pt
+}
+
+% ============================================================================
+% SCENARIO BOX (Day 3)
+% ============================================================================
+
+\newtcolorbox{scenariobox}{
+    breakable,
+    enhanced,
+    colback=lightgray,
+    colframe=emphasiscolor,
+    arc=2mm,
+    boxrule=0.5pt,
+    left=10pt,
+    right=10pt,
+    top=10pt,
+    bottom=10pt
+}
+
+% ============================================================================
+% PSYCHOLOGY ENVIRONMENTS (Day 2)
+% ============================================================================
+
+% Narrative story environment for Alex's journey
+\newenvironment{story}{%
+    \begin{tcolorbox}[
+        breakable,
+        enhanced,
+        colback=white,
+        colframe=primarycolor!50,
+        arc=3mm,
+        boxrule=1pt,
+        left=15pt,
+        right=15pt,
+        top=15pt,
+        bottom=15pt,
+        shadow={2mm}{-2mm}{0mm}{black!20}
+    ]
+    \itshape
+}{%
+    \end{tcolorbox}
+}
+
+% Theoretical analysis environment
+\newenvironment{analysis}{%
+    \begin{tcolorbox}[
+        breakable,
+        enhanced,
+        colback=emphasiscolor!5,
+        colframe=emphasiscolor,
+        arc=2mm,
+        boxrule=0.5pt,
+        left=10pt,
+        right=10pt,
+        top=10pt,
+        bottom=10pt,
+        leftrule=4pt
+    ]
+}{%
+    \end{tcolorbox}
+}
+
+% Application to teaching environment
+\newenvironment{application}{%
+    \begin{tcolorbox}[
+        breakable,
+        enhanced,
+        colback=accentgreen!5,
+        colframe=accentgreen,
+        arc=2mm,
+        boxrule=0.5pt,
+        left=10pt,
+        right=10pt,
+        top=10pt,
+        bottom=10pt,
+        title={\textbf{Application to Teaching}},
+        coltitle=white,
+        colbacktitle=accentgreen
+    ]
+}{%
+    \end{tcolorbox}
+}
+
+% Warning/caution environment for common mistakes
+\newenvironment{caution}{%
+    \begin{tcolorbox}[
+        breakable,
+        enhanced,
+        colback=warningcolor!5,
+        colframe=warningcolor,
+        arc=2mm,
+        boxrule=1pt,
+        left=10pt,
+        right=10pt,
+        top=10pt,
+        bottom=10pt,
+        title={\textbf{Caution}},
+        coltitle=white,
+        colbacktitle=warningcolor
+    ]
+}{%
+    \end{tcolorbox}
+}
+
+% ============================================================================
+% CONCLUSION ENVIRONMENTS
+% ============================================================================
+
+% Voice box for Claude's different voices in conclusion
+\newenvironment{voicebox}[1]{%
+    \begin{tcolorbox}[
+        breakable,
+        enhanced,
+        colback=white,
+        colframe=emphasiscolor,
+        arc=3mm,
+        boxrule=1pt,
+        left=15pt,
+        right=15pt,
+        top=15pt,
+        bottom=15pt,
+        title={\textbf{#1}},
+        coltitle=white,
+        colbacktitle=emphasiscolor
+    ]
+}{%
+    \end{tcolorbox}
+}
+
+% ============================================================================
+% ADDITIONAL PSYCHOLOGY ENVIRONMENTS (Day 2 - from psychology_environments.tex)
+% ============================================================================
+
+% Story section environment
+\newtcolorbox{storysection}[1][]{
+    breakable,
+    enhanced,
+    colback=white,
+    colframe=white,
+    arc=0mm,
+    boxrule=0pt,
+    left=0pt,
+    right=0pt,
+    top=5pt,
+    bottom=5pt,
+    before skip=10pt,
+    after skip=10pt,
+    #1
+}
+
+% Theory section environment
+\newtcolorbox{theorysection}[1]{
+    breakable,
+    enhanced,
+    colback=lightgray,
+    colframe=emphasiscolor,
+    arc=2mm,
+    boxrule=0.8pt,
+    left=12pt,
+    right=12pt,
+    top=12pt,
+    bottom=12pt,
+    title={\large\bfseries Theory: #1},
+    coltitle=white,
+    colbacktitle=emphasiscolor,
+    attach boxed title to top left={yshift=-3mm, xshift=5mm}
+}
+
+% Alex's reflection environment
+\newtcolorbox{alexreflection}{
+    breakable,
+    enhanced,
+    colback=primarycolor!10,
+    colframe=primarycolor,
+    arc=2mm,
+    boxrule=0.5pt,
+    left=10pt,
+    right=10pt,
+    top=10pt,
+    bottom=10pt,
+    leftrule=3pt,
+    before skip=8pt,
+    after skip=8pt
+}
+
+% Teacher connection environment
+\newtcolorbox{teacherconnection}{
+    breakable,
+    enhanced,
+    colback=warningcolor!10,
+    colframe=warningcolor,
+    arc=2mm,
+    boxrule=0.8pt,
+    left=10pt,
+    right=10pt,
+    top=12pt,
+    bottom=12pt,
+    title={\bfseries Connection to Your Teaching},
+    coltitle=white,
+    colbacktitle=warningcolor,
+    attach boxed title to top left={yshift=-3mm, xshift=5mm}
+}
+
+% Psychology deep dive environment
+\newtcolorbox{psychologydeep}[1]{
+    breakable,
+    enhanced,
+    colback=white,
+    colframe=emphasiscolor,
+    arc=2mm,
+    boxrule=1pt,
+    left=12pt,
+    right=12pt,
+    top=12pt,
+    bottom=12pt,
+    title={\bfseries Deep Dive: #1},
+    coltitle=white,
+    colbacktitle=emphasiscolor,
+    fonttitle=\small,
+    attach boxed title to top left={yshift=-2.5mm, xshift=5mm}
+}
+
+% Practical application environment
+\newtcolorbox{practicalapplication}{
+    breakable,
+    enhanced,
+    colback=primarycolor!5,
+    colframe=primarycolor,
+    arc=2mm,
+    boxrule=0.8pt,
+    left=10pt,
+    right=10pt,
+    top=12pt,
+    bottom=12pt,
+    title={\bfseries Apply This in Your Classroom},
+    coltitle=white,
+    colbacktitle=primarycolor,
+    attach boxed title to top left={yshift=-3mm, xshift=5mm}
+}
+
+% Reflection prompt environment
+\newtcolorbox{reflectionprompt}{
+    breakable,
+    enhanced,
+    colback=warningcolor!5,
+    colframe=warningcolor,
+    arc=2mm,
+    boxrule=0.5pt,
+    left=10pt,
+    right=10pt,
+    top=10pt,
+    bottom=10pt,
+    title={\bfseries Reflect on Your Journey},
+    coltitle=white,
+    colbacktitle=warningcolor,
+    fonttitle=\small,
+    attach boxed title to top left={yshift=-2.5mm, xshift=5mm}
+}
+
+% ============================================================================
+% DAY 5: ERA-SPECIFIC ENVIRONMENT VARIANTS
+% ============================================================================
+
+% Ancient era important box
+\newtcolorbox{ancientimportant}{
+  enhanced,
+  colback=ancient-box,
+  colframe=ancient-accent,
+  fonttitle=\bfseries,
+  title=Important,
+  arc=2mm,
+  boxrule=2pt,
+  left=10pt, right=10pt, top=10pt, bottom=10pt,
+  breakable,
+  overlay={\node[anchor=north west,outer sep=2pt] at (frame.north west) {\pgfornament[width=1cm,color=ancient-accent]{61}};}
+}
+
+% Medieval illuminated box
+\newtcolorbox{medievalimportant}{
+  enhanced,
+  colback=medieval-box,
+  colframe=medieval-accent,
+  fonttitle=\bfseries,
+  title=Important,
+  arc=1mm,
+  boxrule=2.5pt,
+  left=12pt, right=12pt, top=12pt, bottom=12pt,
+  breakable
+}
+
+% Modern clean box
+\newtcolorbox{modernimportant}{
+  enhanced,
+  colback=modern-box,
+  colframe=modern-accent,
+  fonttitle=\bfseries,
+  title=Important,
+  sharp corners,
+  boxrule=1pt,
+  left=8pt, right=8pt, top=8pt, bottom=8pt,
+  breakable
+}
+
+% Cicero's wisdom box
+\newtcolorbox{cicerowisdom}{
+  enhanced,
+  colback=ancient-box,
+  colframe=ancient-accent,
+  fonttitle=\bfseries\itshape,
+  title=Cicero's Wisdom,
+  arc=2mm,
+  boxrule=2pt,
+  left=12pt, right=12pt, top=12pt, bottom=12pt,
+  breakable,
+  before skip=1.5em,
+  after skip=1.5em
+}
+
+% Socratic dialogue box
+\newtcolorbox{socraticbox}{
+  enhanced,
+  colback=ancient-box!50,
+  colframe=ancient-accent,
+  fonttitle=\bfseries\itshape,
+  title=Socratic Dialogue,
+  arc=2mm,
+  boxrule=1.5pt,
+  left=10pt, right=10pt, top=10pt, bottom=10pt,
+  breakable
+}
+
+% Dream sequence box
+\newtcolorbox{dreamsequence}{
+  enhanced,
+  colback=dream-box,
+  colframe=dream-accent,
+  notitle,
+  arc=3mm,
+  boxrule=0.8pt,
+  left=15pt, right=15pt, top=10pt, bottom=10pt,
+  breakable
+}

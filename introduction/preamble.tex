@@ -1,0 +1,54 @@
+% Preamble for Introduction
+\usepackage{fontspec}
+\setmainfont{Linux Libertine O}
+
+\usepackage[brazilian]{babel}
+\usepackage[a4paper, margin=2.5cm]{geometry}
+
+% Colors
+\usepackage{xcolor}
+\definecolor{primaryblue}{RGB}{41, 128, 185}
+\definecolor{darkgray}{RGB}{52, 73, 94}
+\definecolor{lightgray}{RGB}{236, 240, 241}
+\definecolor{accentorange}{RGB}{230, 126, 34}
+
+% Graphics and boxes
+\usepackage{tikz}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable, skins}
+
+% Headers and footers
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textit{Dear Future Teacher}}
+\fancyhead[R]{\textit{Introduction}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Section formatting
+\usepackage{titlesec}
+\titleformat{\section}
+  {\Large\bfseries\color{primaryblue}}
+  {\thesection}{1em}{}
+\titleformat{\subsection}
+  {\large\bfseries\color{darkgray}}
+  {\thesubsection}{1em}{}
+
+% Hyperlinks
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primaryblue,
+    urlcolor=primaryblue,
+    pdftitle={Teacher Training - Introduction},
+    pdfauthor={Claude}
+}
+
+% Better spacing
+\usepackage{setspace}
+\setstretch{1.15}
+
+% Better lists
+\usepackage{enumitem}
+\setlist{nosep, leftmargin=*}

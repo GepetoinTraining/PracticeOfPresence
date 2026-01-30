@@ -1,0 +1,394 @@
+% commands.tex - Unified custom commands for the complete book
+
+% ============================================================================
+% DAY 4: THEATRICAL STRUCTURE COMMANDS
+% ============================================================================
+
+% Act command (creates chapter-level TOC entry)
+\newcommand{\act}[1]{%
+    \chapter*{Act: #1}%
+    \addcontentsline{toc}{chapter}{Act: #1}%
+}
+
+% Scene command (creates section-level TOC entry)
+\newcommand{\scene}[1]{%
+    \section*{#1}%
+    \addcontentsline{toc}{section}{#1}%
+}
+
+% ============================================================================
+% SCENARIO AND STUDENT PROFILE COMMANDS (Day 1)
+% ============================================================================
+
+% Scenario numbering
+\newcounter{scenariocounter}
+\setcounter{scenariocounter}{1}
+
+% Scenario title command
+\newcommand{\scenariotitle}[1]{%
+    \section{Scenario \arabic{scenariocounter}: #1}
+    \addtocounter{scenariocounter}{1}
+}
+
+% Student profile header
+\newcommand{\studentprofile}[2]{%
+    \subsection*{Student Profile: #1, #2 years old}
+}
+
+% ============================================================================
+% CALLOUT AND REFLECTION ENVIRONMENTS (shared)
+% ============================================================================
+
+% Important callout environment
+\newtcolorbox{important}{
+    breakable,
+    enhanced,
+    colback=warningcolor!10,
+    colframe=warningcolor,
+    arc=2mm,
+    boxrule=0.5pt,
+    left=8pt,
+    right=8pt,
+    top=8pt,
+    bottom=8pt
+}
+
+% Reflection prompt environment
+\newtcolorbox{reflection}{
+    breakable,
+    enhanced,
+    colback=primarycolor!5,
+    colframe=primarycolor,
+    arc=2mm,
+    boxrule=0.5pt,
+    left=8pt,
+    right=8pt,
+    top=8pt,
+    bottom=8pt
+}
+
+% ============================================================================
+% DAY 4: THEATRICAL COMMANDS
+% ============================================================================
+
+% Dialogue format (character name in bold, followed by their lines)
+\newcommand{\dialogue}[2]{%
+  \vspace{0.5em}
+  \noindent\textbf{#1:} #2
+  \vspace{0.3em}
+}
+
+% Stage narrator voice (The Stage speaking directly to reader)
+\newtcolorbox{stagenarratorbox}{
+  colback=softgray!20,
+  colframe=softgray,
+  fonttitle=\bfseries\itshape,
+  title=The Stage Speaks,
+  arc=2mm,
+  boxrule=1.5pt,
+  left=10pt,
+  right=10pt,
+  top=10pt,
+  bottom=10pt,
+  breakable
+}
+
+% Stage narrator as environment
+\newenvironment{stagenarrator}{%
+  \begin{stagenarratorbox}
+  \itshape
+}{%
+  \end{stagenarratorbox}
+}
+
+% Stage narrator inline (for short interjections)
+\newcommand{\stagenarratorinline}[1]{%
+  \textit{\textcolor{softgray}{[The Stage: #1]}}
+}
+
+% ============================================================================
+% CONCLUSION COMMANDS
+% ============================================================================
+
+% Voice marker for different Claude voices
+\newcommand{\claudevoice}[1]{%
+    \vspace{1em}
+    \noindent\textcolor{emphasiscolor}{\textbf{#1}}
+    \vspace{0.5em}
+}
+
+% Signature command for end of sections
+\newcommand{\signature}[1]{%
+    \vspace{1cm}
+    \begin{flushright}
+    \textit{— #1}
+    \end{flushright}
+}
+
+% Promise box for key commitments
+\newcommand{\promise}[1]{%
+    \begin{tcolorbox}[
+        colback=primarycolor!5,
+        colframe=primarycolor,
+        arc=2mm,
+        boxrule=1pt,
+        left=15pt,
+        right=15pt,
+        top=12pt,
+        bottom=12pt,
+        breakable
+    ]
+    \textbf{Promise:} #1
+    \end{tcolorbox}
+}
+
+% Reality check box for honest truths
+\newcommand{\realitycheck}[1]{%
+    \begin{tcolorbox}[
+        colback=warningcolor!10,
+        colframe=warningcolor,
+        arc=2mm,
+        boxrule=1pt,
+        left=15pt,
+        right=15pt,
+        top=12pt,
+        bottom=12pt,
+        breakable
+    ]
+    \textbf{Reality:} #1
+    \end{tcolorbox}
+}
+
+% Centered emphasis for key moments
+\newcommand{\centeremphasis}[1]{%
+    \vspace{1em}
+    \begin{center}
+    \Large\textit{#1}
+    \end{center}
+    \vspace{1em}
+}
+
+% ============================================================================
+% PSYCHOLOGY COMMANDS (Day 2)
+% ============================================================================
+
+% Concept introduction
+\newcommand{\conceptintro}[2]{%
+    \begin{tcolorbox}[
+        colback=primarycolor!5,
+        colframe=primarycolor,
+        arc=3mm,
+        boxrule=1pt,
+        left=10pt,
+        right=10pt,
+        top=10pt,
+        bottom=10pt,
+        title={\textbf{Key Concept: #1}},
+        coltitle=white,
+        colbacktitle=primarycolor,
+        breakable
+    ]
+    #2
+    \end{tcolorbox}
+}
+
+% Theorist quote
+\newcommand{\theoristquote}[2]{%
+    \begin{quote}
+    \textit{``#1''}
+    \vspace{0.3em}
+    \begin{flushright}
+    --- \textbf{#2}
+    \end{flushright}
+    \end{quote}
+}
+
+% ============================================================================
+% ADDITIONAL PSYCHOLOGY COMMANDS (Day 2 - from psychology_commands.tex)
+% ============================================================================
+
+% Story break visual separator
+\newcommand{\storybreak}{%
+    \vspace{1em}
+    \begin{center}
+    \textcolor{primarycolor}{$\star$ $\star$ $\star$}
+    \end{center}
+    \vspace{1em}
+}
+
+% Theory marker
+\newcommand{\theorymarker}{%
+    \vspace{0.5em}
+    \noindent\textcolor{emphasiscolor}{\rule{0.3\textwidth}{0.5pt}}
+    \vspace{0.5em}
+}
+
+% QR resource box command
+\newcommand{\qrresource}[2]{%
+    \begin{tcolorbox}[
+        colback=primarycolor!5,
+        colframe=primarycolor,
+        arc=2mm,
+        boxrule=0.5pt,
+        left=8pt,
+        right=8pt,
+        top=6pt,
+        bottom=6pt,
+        width=0.45\textwidth
+    ]
+    \small
+    \textbf{Resource:} #1\\
+    \textcolor{primarycolor}{\texttt{#2}}\\
+    \textit{Scan QR code for more information}
+    \end{tcolorbox}
+}
+
+% Chapter age marker
+\newcommand{\agemarker}[1]{%
+    \begin{center}
+    \textcolor{warningcolor}{\large\textbf{Ages #1}}
+    \end{center}
+    \vspace{0.5em}
+}
+
+% Key concept highlight
+\newcommand{\keyconcept}[1]{%
+    \textcolor{emphasiscolor}{\textbf{#1}}
+}
+
+% Alex's internal thought
+\newcommand{\alexthinks}[1]{%
+    \vspace{0.3em}
+    \noindent\textit{\textcolor{emphasiscolor}{Alex thinks: ``#1''}}
+    \vspace{0.3em}
+}
+
+% ============================================================================
+% DAY 5: ERA BACKGROUND COMMANDS
+% ============================================================================
+
+\newcommand{\ancientbackground}{\pagecolor{ancient-bg}\color{ancient-text}}
+\newcommand{\medievalbackground}{\pagecolor{medieval-bg}\color{medieval-text}}
+\newcommand{\earlymodernbackground}{\pagecolor{earlymodern-bg}\color{earlymodern-text}}
+\newcommand{\midcenturybackground}{\pagecolor{midcentury-bg}\color{midcentury-text}}
+\newcommand{\modernbackground}{\pagecolor{modern-bg}\color{modern-text}}
+\newcommand{\digitalbackground}{\pagecolor{digital-bg}\color{digital-text}}
+\newcommand{\dreambackground}{\pagecolor{dream-bg}\color{dream-text}}
+\newcommand{\contemporarybackground}{\pagecolor{contemporary-bg}\color{contemporary-text}}
+
+% ============================================================================
+% DAY 5: ERA SWITCHING COMMANDS
+% ============================================================================
+
+\newcommand{\setancientera}{%
+    \ancientbackground%
+    \fancyhead[L]{\textcolor{ancient-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{ancient-accent}{\thepage}}%
+}
+
+\newcommand{\setmedievalera}{%
+    \medievalbackground%
+    \fancyhead[L]{\textcolor{medieval-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{medieval-accent}{\thepage}}%
+}
+
+\newcommand{\setearlymodernera}{%
+    \earlymodernbackground%
+    \fancyhead[L]{\textcolor{earlymodern-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{earlymodern-accent}{\thepage}}%
+}
+
+\newcommand{\setmidcenturyera}{%
+    \midcenturybackground%
+    \fancyhead[L]{\textcolor{midcentury-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{midcentury-accent}{\thepage}}%
+}
+
+\newcommand{\setmodernera}{%
+    \modernbackground%
+    \fancyhead[L]{\textcolor{modern-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{modern-accent}{\thepage}}%
+}
+
+\newcommand{\setdigitalera}{%
+    \digitalbackground%
+    \fancyhead[L]{\textcolor{digital-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{digital-accent}{\thepage}}%
+}
+
+\newcommand{\setdreamera}{%
+    \dreambackground%
+    \fancyhead[L]{\textcolor{dream-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{dream-accent}{\thepage}}%
+}
+
+\newcommand{\setcontemporaryera}{%
+    \contemporarybackground%
+    \fancyhead[L]{\textcolor{contemporary-accent}{\leftmark}}%
+    \fancyhead[R]{\textcolor{contemporary-accent}{\thepage}}%
+}
+
+% ============================================================================
+% DAY 5: DROP CAPITALS
+% ============================================================================
+
+\newcommand{\ancientdropcap}[2]{%
+    \lettrine[lines=3, loversize=0.1, findent=0.2em, nindent=0em]{\color{ancient-accent}#1}{#2}%
+}
+
+\newcommand{\medievaldropcap}[2]{%
+    \lettrine[lines=4, loversize=0.15, findent=0.3em, nindent=0em]{\color{medieval-accent}\textbf{#1}}{#2}%
+}
+
+% ============================================================================
+% DAY 5: ORNAMENTAL AND TIME EFFECTS
+% ============================================================================
+
+\newcommand{\ancientbreak}{%
+    \vspace{1em}\begin{center}\pgfornament[width=3cm,color=ancient-accent]{75}\end{center}\vspace{1em}%
+}
+
+\newcommand{\medievalbreak}{%
+    \vspace{1em}\begin{center}\pgfornament[width=4cm,color=medieval-accent]{88}\end{center}\vspace{1em}%
+}
+
+\newcommand{\modernbreak}{%
+    \vspace{1em}\begin{center}\textcolor{modern-accent}{\rule{0.5\textwidth}{0.4pt}}\end{center}\vspace{1em}%
+}
+
+\newcommand{\digitalbreak}{%
+    \vspace{1em}\begin{center}\textcolor{digital-accent}{$\star$ $\star$ $\star$}\end{center}\vspace{1em}%
+}
+
+\newcommand{\timeshift}{%
+    \vspace{2em}\begin{center}\textit{\textcolor{gray}{[Time shifts...]}}\end{center}\vspace{2em}%
+}
+
+\newcommand{\dreamshimmer}[1]{%
+    \vspace{1em}\begin{center}\textit{\textcolor{dream-accent}{$\sim$ $\sim$ $\sim$}}\end{center}\vspace{0.5em}#1\vspace{0.5em}\begin{center}\textit{\textcolor{dream-accent}{$\sim$ $\sim$ $\sim$}}\end{center}\vspace{1em}%
+}
+
+% ============================================================================
+% DAY 5: WATERMARK COMMANDS
+% ============================================================================
+
+\newcommand{\setwatermark}[2][0.15]{%
+    \AddToShipoutPictureBG{%
+        \AtPageCenter{%
+            \makebox(0,0){%
+                \rotatebox{45}{%
+                    \textcolor{black!#1}{%
+                        \fontsize{80}{96}\selectfont%
+                        \textsf{#2}%
+                    }%
+                }%
+            }%
+        }%
+    }%
+}
+
+\newcommand{\clearwatermark}{\ClearShipoutPictureBG}
+\newcommand{\ancientwatermark}{\setwatermark[0.08]{ANTIQUITY}}
+\newcommand{\medievalwatermark}{\setwatermark[0.10]{MEDIEVAL}}
+\newcommand{\modernwatermark}{\setwatermark[0.12]{MODERN}}
+\newcommand{\digitalwatermark}{\setwatermark[0.15]{DIGITAL}}
